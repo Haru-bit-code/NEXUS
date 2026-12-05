@@ -1,0 +1,42 @@
+name: nexus-local
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: nexus
+      POSTGRES_DB: nexus
+      POSTGRES_PASSWORD: local-demo-only
+    volumes: [nexus-db:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U nexus -d nexus"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    init: true
+    depends_on:
+      db: {condition: service_healthy}
+    environment:
+      DATABASE_URL: postgresql://nexus:local-demo-only@db/nexus
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:4101/v1/inbox', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+  web:
+    build: .
+    init: true
+    depends_on:
+      api: {condition: service_healthy}
+    ports: ["127.0.0.1:${NEXUS_PORT:-4310}:3000"]
+    environment:
+      NEXUS_API_URL: http://api:4101
+      NEXUS_ORIGIN: ${NEXUS_ORIGIN:-http://localhost:4310}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:-}
+      NEXUS_SESSION_KEY: ${NEXUS_SESSION_KEY:-}
+volumes:
+  nexus-db: {}

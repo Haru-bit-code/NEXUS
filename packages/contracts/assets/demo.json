@@ -1,0 +1,79 @@
+[
+  {
+    "id": "sign-in",
+    "sender": "Access",
+    "source": "Device security",
+    "title": "Unrecognized sign-in",
+    "preview": "A new device requested access.",
+    "channel": "notification",
+    "thread": "security",
+    "critical": true,
+    "at": "2026-11-18T09:48:00Z"
+  },
+  {
+    "id": "interview",
+    "sender": "Northline Studio",
+    "source": "Hiring team",
+    "title": "Interview invitation",
+    "preview": "The team shared a time for your portfolio review.",
+    "channel": "mail",
+    "thread": "northline",
+    "critical": false,
+    "at": "2026-11-18T09:43:00Z"
+  },
+  {
+    "id": "handoff",
+    "sender": "Studio team",
+    "source": "SMS conversation",
+    "title": "Project handoff",
+    "preview": "The updated screens are ready for a look.",
+    "channel": "sms",
+    "thread": "studio",
+    "critical": false,
+    "at": "2026-11-18T09:38:00Z"
+  },
+  {
+    "id": "deadline",
+    "sender": "Studio team",
+    "source": "SMS conversation",
+    "title": "Deadline confirmed",
+    "preview": "The review is scheduled for Friday morning.",
+    "channel": "sms",
+    "thread": "studio",
+    "critical": false,
+    "at": "2026-11-18T09:33:00Z"
+  },
+  {
+    "id": "research",
+    "sender": "Field Notes",
+    "source": "Research digest",
+    "title": "Model release notes",
+    "preview": "A smaller model for on-device inference.",
+    "channel": "mail",
+    "thread": "fieldnotes",
+    "critical": false,
+    "at": "2026-11-18T09:28:00Z"
+  },
+  {
+    "id": "invoice",
+    "sender": "Ledger",
+    "source": "Billing",
+    "title": "Invoice ready",
+    "preview": "Your monthly statement is available.",
+    "channel": "notification",
+    "thread": "ledger",
+    "critical": false,
+    "at": "2026-11-18T09:23:00Z"
+  },
+  {
+    "id": "digest",
+    "sender": "Reading list",
+    "source": "Bookmarks",
+    "title": "Weekly reading list",
+    "preview": "Three articles saved from this week.",
+    "channel": "notification",
+    "thread": "reading",
+    "critical": false,
+    "at": "2026-11-18T09:18:00Z"
+  }
+]

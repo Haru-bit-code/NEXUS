@@ -1,0 +1,37 @@
+[
+  {
+    "category": "security",
+    "score": 98,
+    "terms": [
+      "security alert",
+      "unrecognized sign-in",
+      "fraud",
+      "suspicious login"
+    ]
+  },
+  {
+    "category": "jobs",
+    "score": 92,
+    "terms": ["interview", "job offer", "recruiter"]
+  },
+  {
+    "category": "finance",
+    "score": 85,
+    "terms": ["payment due", "transaction", "invoice"]
+  },
+  {
+    "category": "work",
+    "score": 80,
+    "terms": ["review requested", "deadline", "incident"]
+  },
+  {
+    "category": "ai-tech",
+    "score": 65,
+    "terms": ["model release", "inference", "ai research"]
+  },
+  {
+    "category": "work",
+    "score": 55,
+    "terms": ["handoff", "project", "standup"]
+  }
+]

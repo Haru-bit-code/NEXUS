@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.next/
+.env*
+!.env.example
+*.tsbuildinfo
+.gradle/
+build/
+local.properties
+*.jks
+*.keystore
+.venv/
+.local/
+__pycache__/
+*.pyc

@@ -1,0 +1,50 @@
+{
+  "jobs": [
+    "candidate portfolio shortlisted",
+    "hiring panel reviews portfolio",
+    "candidate screening invitation",
+    "recruitment panel shortlisted candidate",
+    "portfolio screening stage",
+    "recruitment shortlist update"
+  ],
+  "work": [
+    "sprint planning backlog",
+    "team milestone planning",
+    "release milestone review",
+    "sprint retrospective team",
+    "backlog grooming session",
+    "planning session retrospective"
+  ],
+  "finance": [
+    "card billing statement",
+    "debit charge dispute",
+    "billing cycle statement",
+    "merchant charge receipt",
+    "credit debit settlement",
+    "merchant settlement receipt"
+  ],
+  "security": [
+    "unauthorized device access",
+    "credential breach detected",
+    "unauthorized access attempt",
+    "credential reset device",
+    "account breach detected",
+    "unexpected device access"
+  ],
+  "ai-tech": [
+    "neural benchmark results",
+    "transformer benchmark evaluation",
+    "tensor quantization benchmark",
+    "neural network research",
+    "transformer quantization study",
+    "tensor model evaluation"
+  ],
+  "other": [
+    "weekly reading roundup",
+    "weekend playlist ready",
+    "sports highlights available",
+    "weather forecast today",
+    "reading list update",
+    "music playlist shared"
+  ]
+}

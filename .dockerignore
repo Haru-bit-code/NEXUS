@@ -1,0 +1,16 @@
+**
+!package*.json
+!apps/
+!apps/web/
+!apps/web/**
+!backend/
+!backend/requirements*.txt
+!backend/nexus/
+!backend/nexus/**
+!packages/
+!packages/**
+**/__pycache__
+**/node_modules
+**/.next
+**/*.tsbuildinfo
+**/.env*

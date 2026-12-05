@@ -1,0 +1,23 @@
+{
+  "name": "nexus-hub",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "npm run build -w @nexus/web",
+    "web": "npm run dev -w @nexus/web -- -p 4310",
+    "api": ".venv/bin/python -m uvicorn backend.nexus.main:app --host 127.0.0.1 --port 4101",
+    "test": ".venv/bin/python -m unittest discover -s backend/tests -v",
+    "test:integration": "node --test tests/live.integration.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "typescript": "5.9.3"
+  }
+}
