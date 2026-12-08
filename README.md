@@ -1,17 +1,23 @@
 # NEXUS
 
-NEXUS is an offline-first Android inbox for notifications, SMS notification threads and mail. It scores incoming alerts on the phone, groups related updates and lets you choose which ones deserve an alert. On Android, tap a conversation to expand it or double-tap a message to open its source app. The destination depends on the action supplied by that app.
+NEXUS is an offline-first Android notification inbox. It groups updates from different apps, scores them on your phone, and lets you decide which apps, people, and topics deserve an alert. Tap a conversation to expand it. Double-tap a message to return to its source app.
 
-| To try NEXUS | Start here | What you’ll see |
-| --- | --- | --- |
-| Explore on a laptop | [Run the laptop workspace](#run-the-laptop-workspace) | Seven labeled sample signals, including a two-message SMS conversation. The demo runs with SQLite and needs no Google account. |
-| Use it on a phone | [Build and run Android](#build-and-run-android) | Start with mock data, then enable capture for eligible notifications on your own phone. The inbox and classifier work offline. |
-| See phone activity on the laptop | [Pair the phone and laptop](#pair-the-phone-and-laptop) | An opt-in, encrypted snapshot of category totals. Sender names and message text stay on the phone. |
-| Work on the project | [Backend architecture](#backend-architecture) · [Tests and repository map](#tests-and-repository-map) | A FastAPI modular monolith, a Next.js web client and a native Kotlin/Jetpack Compose app. |
+The companion web app includes a seven-notification demo you can explore before connecting a phone or signing in. If you pair a phone, it can share encrypted category totals with your browser.
 
-## Run the laptop workspace
+[Try the web demo](#try-the-web-demo) · [Build the Android app](#build-the-android-app) · [Contribute](#contribute) · [MIT License](LICENSE)
 
-Use Python 3.12 and Node.js 22.12 or later. From the repository root on macOS or Linux, install the dependencies and start the app.
+![NEXUS web dashboard showing seven sample notifications, four priority alerts, a channel breakdown, and an unpaired Android device.](docs/assets/nexus-demo.png)
+
+## What you can do
+
+- **Triage notifications on Android.** The local classifier recognizes jobs, work, finance, security, and AI/tech updates. A score of 80 or above enters the priority lane. Set per-app priorities, add words to promote or quiet, or opt into a sender ranking that learns from alerts you open and dismiss.
+- **Follow conversations.** The Alerts view groups eligible SMS notifications into threads. Sending texts and managing carrier SMS/MMS remain with your messaging app.
+- **Review mail.** Google sign-in and Gmail access are separate choices. Connecting read-only Gmail adds inbox counts and a ranked list of recent senders and subjects.
+- **Explore the laptop dashboard.** Home, Alerts, Mail, Analytics, and Settings share a responsive layout. Search the sample inbox, expand its two-message SMS thread, or replay the batch to see duplicate handling in action.
+
+## Try the web demo
+
+Clone the repository or choose **Code → Download ZIP** on GitHub and extract it. Open a terminal at the repository root. The local launcher supports macOS and Linux with **Python 3.12** and **Node.js 22.12 or later**.
 
 ```sh
 python3 -m venv .venv
@@ -20,104 +26,80 @@ npm ci
 .venv/bin/python scripts/dev.py
 ```
 
-Open [the laptop workspace](http://localhost:4310). The launcher builds Next.js, starts one FastAPI process on port 4101 and serves the web client on port 4310. Both bind to loopback. Ctrl-C stops both. The first run seeds four priority, two grouped and one quiet signal in `.local/nexus/`; future runs reuse these SQLite files. Use `NEXUS_DATA_DIR` to choose another local directory. For active editing, the launcher also supports `--reload` on systems that support file watching.
+Open [NEXUS on localhost](http://localhost:4310). Choose **Home → Review priority** to see the four highest-scoring samples, or **Alerts → SMS** to expand **Project handoff**. The demo runs with SQLite and requires neither Docker nor Google credentials.
 
-The Android APK runs its own inbox, rules, model and worker with the laptop and Docker stopped. For a laptop-only demo, the phone is optional.
+The launcher starts Next.js on port 4310 and FastAPI on port 4101, both on loopback. Local data lives in `.local/nexus/`. Press **Ctrl+C** to stop both processes. For development with file watching, run `.venv/bin/python scripts/dev.py --reload`.
 
-1. In **Home**, choose **Review priority** to see the 80+ lane.
-2. In **Alerts**, select **SMS** and expand **Project handoff** to see the two messages. A conversation can be archived in this browser.
-3. Open **Analytics** for lanes, categories and senders. **Settings → Routing → Replay sample batch** reprocesses the seven inputs and reports duplicates.
-4. **Mail** shows labeled examples. A separately authorized Gmail connection shows inbox counts and ranks the sender and subject of recent mail. Pair a phone under **Settings → Sync** to see its category totals.
+## Build the Android app
 
-The dark liquid-glass layout follows the supplied web design, with a full sidebar from 1200 px, an icon rail from 768 px and a bottom bar below that. ⌘K or Ctrl K focuses search. The moving background can be switched off under **Settings → General** and respects reduced-motion preferences.
-
-## Build and run Android
-
-Use JDK 17 and Android SDK Platform 34, Build Tools 34.0.0 and Platform Tools. The project includes Gradle Wrapper 8.7. Open `android/` in Android Studio or run the following from that directory:
+Use **JDK 17**, **Android SDK Platform 34**, **Build Tools 34.0.0**, and **Platform Tools**. Open the [Android project](android/) in Android Studio, or use the included Gradle wrapper from the repository root:
 
 ```sh
+cd android
 ./gradlew :app:assembleDebug :app:testDebugUnitTest
 ```
 
-The APK is at `android/app/build/outputs/apk/debug/app-debug.apk` relative to the repo. Install it on a chosen development device with `adb -s SERIAL install -r app/build/outputs/apk/debug/app-debug.apk` from `android/`. Android 8.0 or later is required. Initial launch uses mock data. The deterministic classifier, inbox, SMS examples and worker history run locally.
-
-**To try device capture**, open Settings, enable **Local capture** (the app switches to **This phone**), then grant **Android notification access**. For an APK installed from a file on Android 13 or later, first allow restricted settings from the app's **App info** menu. **Capture status** shows whether each requirement is met and how many notifications were saved or skipped. By default rows show the app name and category. **Show sender and message** additionally keeps that text on the phone for seven days. One-time codes detected by pattern are skipped and long numbers are masked. The filter cannot recognise every format.
-
-**To personalise ranking**, each person sets **My priorities** and **App priorities** on their own phone, with optional always-priority and keep-quiet words. These stay on the device and apply to new notifications.
-
-### Pair the phone and laptop
-
-Enable USB debugging on your chosen development phone and run `adb -s SERIAL reverse tcp:4310 tcp:4310`. Open the laptop app at `http://localhost:4310`. Under **Settings → Sync** choose **Create pairing code**, reveal it and transfer it privately to the phone. Paste the code under **Laptop pairing** and tap **Pair and share counts**. Use **Run review now** on Android and **Read phone totals** on the laptop. A scheduled review also updates the latest encrypted totals. The default interval is 30 minutes. Use **Revoke pairing** or **Forget laptop** to stop sharing. A browser reload requires a new pairing.
-
-The pairing lasts up to 24 hours. Phone and laptop can each keep using their local inbox when disconnected.
-
-## Learned priority list
-
-Turn on **Learn my priorities** under Android **Settings → AI & prioritization**. NEXUS then counts, per sender, which alerts you open and which you swipe away, and shows the ranking under **Your priority list** on Home (with **This phone** selected). You can set any sender to High or Low. It uses counting rules, stores names and counts without message text, and stays on the phone. With Gmail configured as below, **Refresh Gmail counts** also adds recent senders to the same list.
-
-Under **Settings → Storage & data**, use **Remove stored message text** to redact saved alerts or **Forget what was learned** to clear learned senders.
-
-## Mock apps for testing
-
-`android/mocks` builds eight stand-in apps (Mock Gmail, WhatsApp, Slack, LinkedIn, Bank, Amazon, Instagram and News) holding 600 invented notifications and a 400-message mailbox. Open one and tap **Send next 20 notifications**. `scripts/mock_data.py` regenerates the content. The automated run clears NEXUS data and therefore only accepts an emulator:
+The debug APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`. To install it on an Android 8.0+ device or emulator, run the following from the `android/` directory, replacing `SERIAL` with an identifier from `adb devices`:
 
 ```sh
-cd android && ./gradlew :app:assembleDebug :mocks:assembleDebug && cd ..
-python3 scripts/mock_test.py bulk emulator-5554
-python3 scripts/mock_test.py habits emulator-5554
+adb -s SERIAL install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
-The mailbox reaches NEXUS through a receiver that exists only in debug builds and accepts only the adb shell. It exercises parsing and scoring, not Google sign-in or the Gmail API.
+Start with mock data, or enable **Local capture** in Settings and grant **Android notification access**. **Capture status** shows what was saved or skipped. Local routing and review work with the laptop switched off. Android controls the timing of background reviews, which default to every 30 minutes.
 
-## Production setup
+### Privacy and device pairing
 
-[Running NEXUS for your group](docs/production.md) covers the Google project, the HTTPS server with required sign-in, backups and the signed Android release.
+Android makes eligible notifications available to NEXUS after they are posted. By default, the local inbox shows the app name and category. **Show sender and message** opts into keeping additional text on the phone for seven days. The listener skips detected one-time codes and can issue a generic code alert. Detection is pattern-based. **Settings → Storage & data** lets you redact saved text or clear learned senders.
 
-## Optional Google configuration
+To see phone totals on your laptop:
 
-The default build has no credentials. To enable web identity in your own development environment, set `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `NEXUS_ORIGIN` and `NEXUS_SESSION_KEY` in the local process environment (or an ignored `.env` file for Compose). The session key is 32 random bytes encoded as 64 hexadecimal characters. Register the exact callback `http://localhost:4310/api/google/callback` for this loopback configuration. Restart the web client after configuring it. Use a development project and approved test users for Gmail's restricted read-only scope.
+1. Start the web app, connect your development phone over USB, and run `adb -s SERIAL reverse tcp:4310 tcp:4310`.
+2. On the laptop, open **Settings → Sync → Create pairing code**. Transfer the code privately to **Laptop pairing** on the phone and tap **Pair and share counts**.
+3. Tap **Run review now** on the phone, then **Read phone totals** on the laptop. The phone encrypts category counts and the browser decrypts them. Notification text, sender names, and codes stay out of the snapshot.
 
-For Android, register the Android package `dev.nexus.hub` and your development signing certificate in the same Google project. Supply the public web client ID with Gradle property `nexusGoogleWebClientId`. No Android client secret belongs in the app. Use a device with Google Play services. In Settings, **Sign in with Google** selects an identity. **Connect read-only Gmail** separately authorizes access to inbox counts. Google credentials, message bodies and OAuth tokens are never included in paired snapshots.
+Pairing lasts up to 24 hours. Reloading the browser discards its key. Use **Revoke pairing** on the laptop or **Forget laptop** on the phone to stop sharing. [Pairing protocol and trust model](docs/adr/003-trust-and-pairing.md)
 
-## Backend architecture
+## How the project fits together
 
-Routing, Analytics, Pairing and Intelligence run in one Python/FastAPI application. Application protocols isolate domain logic from HTTP and database adapters. Routing commits its inbox row and pending event atomically. Analytics consumes the versioned event idempotently. PostgreSQL and local SQLite use separate module-owned tables. The browser reads the same inbox, metrics, history and encrypted mailbox shapes as the earlier slice.
+| Location | Responsibility |
+| --- | --- |
+| [android/](android/) | Kotlin and Jetpack Compose app, local SQLite inbox, notification listener, Android Keystore, and WorkManager reviews |
+| [apps/web/](apps/web/) | Next.js client, Google and Gmail consent, and browser-side decryption |
+| [backend/nexus/](backend/nexus/) | Python/FastAPI modular monolith for routing, analytics, intelligence, and encrypted pairing |
+| [ai/](ai/README.md) | Reproducible Python training on synthetic data and model weights for offline inference |
+| [packages/contracts/](packages/contracts/) | Versioned OpenAPI contract, shared types, routing rules, and demo fixtures |
 
-The independent [OpenAPI v1 contract](packages/contracts/openapi/v1.json) is served at [the backend reference](http://127.0.0.1:4101/docs). The Python intelligence module trains a small synthetic classifier and exports versioned weights. Kotlin loads them from APK assets and runs inference on the phone. The new read-only `GET /api/briefing` groups the demo inbox by classifier topic and extracts a headline for each group. The existing five screens and thread grouping are preserved.
+Each backend module owns its data and exposes application interfaces independent of FastAPI. Routing saves an inbox item and its pending event together. Analytics uses the event ID to prevent double counting when delivery is retried. The versioned HTTP contract provides a migration path for moving individual modules to NestJS later. [Architecture decision](docs/adr/004-fastapi-monolith.md) · [OpenAPI v1](packages/contracts/openapi/v1.json) · [Roadmap](docs/roadmap.md)
 
-## Optional PostgreSQL and Docker
+**Optional integrations.** To use PostgreSQL, install `backend/requirements-postgres.txt` into the virtual environment and set `DATABASE_URL`. For the containerized local stack, stop the native launcher and run `docker compose up --build -d`. The self-hosting guide covers Google client registration, HTTPS, access control, backups, and Android release signing. [Self-hosting guide](docs/production.md)
 
-For an existing PostgreSQL 16 installation, install `backend/requirements-postgres.txt` into the same virtual environment and set `DATABASE_URL` before starting the launcher. Use a PostgreSQL URL for the NEXUS database. A new installation needs permission to create schemas. The adapter uses the former router, analytics and pairing schemas, including existing pending events and unexpired mailboxes. Switching to the SQLite default creates a separate demo dataset.
+<details>
+<summary>Configure Google for local development</summary>
 
-An optional Compose stack runs PostgreSQL, one FastAPI container and Next.js. With the native launcher stopped, run `docker compose up --build -d`. It publishes only the laptop port on loopback. `docker compose down` keeps the database volume. When upgrading an old Compose project, stop the former NestJS router and analytics containers before starting FastAPI on their database. Compose can remove the retired containers with `--remove-orphans`. The project and database volume names are unchanged.
+For the web app, set `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `NEXUS_ORIGIN=http://localhost:4310`, and `NEXUS_SESSION_KEY` in the launcher environment. Use 32 random bytes encoded as 64 hexadecimal characters for the session key. Register `http://localhost:4310/api/google/callback` as the web client's redirect URI and restart the launcher.
 
-## Tests and repository map
+For Android, register `dev.nexus.hub` and the development certificate fingerprint in the same Google project. Set the public web client ID via the Gradle property `nexusGoogleWebClientId`. Use a device with Google Play services. Choose **Sign in with Google**, then **Connect read-only Gmail** if you want mailbox access.
+
+</details>
+
+## Contribute
+
+Fork the repository, create a branch, and open a pull request describing the change and how you tested it. For a UI change, include a screenshot using mock data. For a routing change, include a synthetic notification and the category or score you expect.
+
+After the local setup, run the checks that cover your change:
 
 ```sh
 .venv/bin/python -m pip install -r backend/requirements-test.txt
 npm test
-python3 ai/train.py --check
+.venv/bin/python ai/train.py --check
 npm run build
 npm run test:web
-# With the local launcher already running
-npm run test:integration
 ```
 
-The optional prior-schema test requires `backend/requirements-postgres.txt` and `NEXUS_TEST_PG_URL` pointing to an **empty disposable PostgreSQL database**. It installs the earlier table definitions, exercises pending-event replay and reuses an active encrypted mailbox. It refuses to modify existing NEXUS schemas. For Android, run `./gradlew :app:assembleDebug :app:testDebugUnitTest` from `android/`.
+Run `npm run test:integration` with the local app running. Android changes can be checked with `./gradlew :app:testDebugUnitTest :app:lintDebug` from `android/`. For notification-volume tests, eight [mock Android apps](android/mocks/) provide 600 synthetic notifications and a 400-message mailbox. The [bulk test runner](scripts/mock_test.py) clears NEXUS app data and requires a disposable emulator.
 
-| Directory | Responsibility |
-| --- | --- |
-| android | Kotlin/Compose clients, local SQLite, notification listener, WorkManager, Keystore and offline inference |
-| apps/web | Next.js views, OAuth gateway and browser decryption |
-| backend/nexus | Python composition root, HTTP adapter and application modules |
-| backend/tests | Backend, OpenAPI, migration, persistence and model regression tests |
-| packages/contracts | Independent OpenAPI v1, web types and shared mobile assets |
-| ai | Reproducible synthetic training corpus and model export |
-| tests | Browser-facing HTTP integration suite |
-| docs | Decision records, roadmap, compatibility and verification |
+See the [verification record](docs/verification.md) for tested scenarios and known gaps, including live Gmail authorization and device-specific background behavior.
 
-Read the [current architecture decision](docs/adr/004-fastapi-monolith.md), [roadmap](docs/roadmap.md), [service contracts](docs/contracts.md), [device routing](docs/adr/002-device-routing.md), [identity and pairing](docs/adr/003-trust-and-pairing.md), [model notes](ai/README.md) and [verification record](docs/verification.md).
+## License
 
-## Scope of this slice
-
-The laptop inbox and its routing analytics are synthetic. Encrypted phone sync shares category counts only. SMS views read eligible notification threads and demo conversations. Full SMS/MMS handling, send/reply, Gmail message bodies, per-person server data and device-fleet validation remain outside this scope. A production setup and release signing are provided, but nothing has been deployed.
+NEXUS is available under the **MIT License**. You may use, modify, and redistribute it, including commercially. Keep the copyright and permission notice with copies or substantial portions of the software. [Full license text](LICENSE)
