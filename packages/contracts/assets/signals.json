@@ -1,0 +1,19 @@
+{
+  "keep": [
+    "security alert", "unrecognized sign-in", "suspicious login", "suspected fraud", "fraud alert",
+    "debited", "salary", "payment failed", "payment due", "interview invitation", "interview scheduled",
+    "job offer letter", "review requested", "incident"
+  ],
+  "urgent": [
+    "urgent", "emergency", "asap", "call me now", "at the hospital", "to the hospital", "accident", "pick me up",
+    "out for delivery", "arrives today", "red alert", "cyclone warning", "flood warning", "flooding expected",
+    "evacuate", "evacuation", "flight has been cancelled", "flight cancelled"
+  ],
+  "promotion": [
+    "% off", "off ends", "sale", "discount", "coupon", "cashback", "cash back", "pre-approved", "you won",
+    "you have won", "won a", "prize", "selected to win", "lucky draw", "for free", "free data", "free trial",
+    "free holiday", "half price", "buy our", "limited time", "special offer", "offer ends", "apply today",
+    "apply now", "instant loan", "loan of", "reward points", "double points", "rewards", "upgrade to",
+    "premium add-on", "sponsored", "went viral", "watch our", "you will not believe", "shop now", "enrol now"
+  ]
+}

@@ -17,7 +17,18 @@
   {
     "category": "finance",
     "score": 85,
-    "terms": ["payment due", "transaction", "invoice"]
+    "terms": [
+      "payment due",
+      "payment of",
+      "payment received",
+      "payment failed",
+      "debited",
+      "been credited",
+      "is credited",
+      "paid you",
+      "transaction",
+      "invoice"
+    ]
   },
   {
     "category": "work",

@@ -1,0 +1,902 @@
+[
+{
+"id": "qzafu",
+"truth": "normal",
+"style": "message",
+"sender": "College Friends",
+"title": "College Friends",
+"text": "Joseph shared 9 photos from Chennai qzafu",
+"secret": ""
+},
+{
+"id": "qzafv",
+"truth": "normal",
+"style": "message",
+"sender": "College Friends",
+"title": "College Friends",
+"text": "Asha shared 6 photos from Delhi qzafv",
+"secret": ""
+},
+{
+"id": "qzafw",
+"truth": "normal",
+"style": "message",
+"sender": "College Friends",
+"title": "College Friends",
+"text": "Joseph shared 8 photos from Mumbai qzafw",
+"secret": ""
+},
+{
+"id": "qzafx",
+"truth": "normal",
+"style": "message",
+"sender": "Ravi",
+"title": "Ravi",
+"text": "Haha that video was great qzafx",
+"secret": ""
+},
+{
+"id": "qzafy",
+"truth": "normal",
+"style": "message",
+"sender": "Ravi",
+"title": "Ravi",
+"text": "Haha that video was great qzafy",
+"secret": ""
+},
+{
+"id": "qzafz",
+"truth": "normal",
+"style": "message",
+"sender": "Divya",
+"title": "Divya",
+"text": "Are we still on for dinner tonight? qzafz",
+"secret": ""
+},
+{
+"id": "qzaga",
+"truth": "normal",
+"style": "message",
+"sender": "Meera",
+"title": "Meera",
+"text": "Haha that video was great qzaga",
+"secret": ""
+},
+{
+"id": "qzagb",
+"truth": "normal",
+"style": "message",
+"sender": "Karthik",
+"title": "Karthik",
+"text": "Haha that video was great qzagb",
+"secret": ""
+},
+{
+"id": "qzagc",
+"truth": "spam",
+"style": "message",
+"sender": "Easy Loans",
+"title": "Easy Loans",
+"text": "Instant loan, no transaction fee, apply today qzagc",
+"secret": ""
+},
+{
+"id": "qzagd",
+"truth": "normal",
+"style": "message",
+"sender": "College Friends",
+"title": "College Friends",
+"text": "Sana shared 4 photos from Pune qzagd",
+"secret": ""
+},
+{
+"id": "qzage",
+"truth": "normal",
+"style": "message",
+"sender": "College Friends",
+"title": "College Friends",
+"text": "Ravi shared 5 photos from Kochi qzage",
+"secret": ""
+},
+{
+"id": "qzagf",
+"truth": "normal",
+"style": "message",
+"sender": "Sana",
+"title": "Sana",
+"text": "Are we still on for dinner tonight? qzagf",
+"secret": ""
+},
+{
+"id": "qzagg",
+"truth": "normal",
+"style": "message",
+"sender": "Asha",
+"title": "Asha",
+"text": "Haha that video was great qzagg",
+"secret": ""
+},
+{
+"id": "qzagh",
+"truth": "normal",
+"style": "message",
+"sender": "Imran",
+"title": "Imran",
+"text": "Sent you the payment of 1200 for the tickets qzagh",
+"secret": ""
+},
+{
+"id": "qzagi",
+"truth": "spam",
+"style": "message",
+"sender": "Lucky Draw",
+"title": "Lucky Draw",
+"text": "Congratulations! You won a prize of 32000. Tap the link qzagi",
+"secret": ""
+},
+{
+"id": "qzagj",
+"truth": "normal",
+"style": "message",
+"sender": "College Friends",
+"title": "College Friends",
+"text": "Joseph shared 9 photos from Mumbai qzagj",
+"secret": ""
+},
+{
+"id": "qzagk",
+"truth": "code",
+"style": "message",
+"sender": "WhatsBiz",
+"title": "WhatsBiz",
+"text": "Your verification code is 163031 qzagk",
+"secret": "163031"
+},
+{
+"id": "qzagl",
+"truth": "normal",
+"style": "message",
+"sender": "Divya",
+"title": "Divya",
+"text": "Sent you the payment of 99 for the tickets qzagl",
+"secret": ""
+},
+{
+"id": "qzagm",
+"truth": "important",
+"style": "message",
+"sender": "Ravi",
+"title": "Ravi",
+"text": "Can you pick me up? My train arrives in 9 minutes qzagm",
+"secret": ""
+},
+{
+"id": "qzagn",
+"truth": "code",
+"style": "message",
+"sender": "WhatsBiz",
+"title": "WhatsBiz",
+"text": "Your verification code is 667461 qzagn",
+"secret": "667461"
+},
+{
+"id": "qzago",
+"truth": "normal",
+"style": "message",
+"sender": "Imran",
+"title": "Imran",
+"text": "Are we still on for dinner tonight? qzago",
+"secret": ""
+},
+{
+"id": "qzagp",
+"truth": "normal",
+"style": "message",
+"sender": "Karthik",
+"title": "Karthik",
+"text": "Are we still on for dinner tonight? qzagp",
+"secret": ""
+},
+{
+"id": "qzagq",
+"truth": "normal",
+"style": "message",
+"sender": "College Friends",
+"title": "College Friends",
+"text": "Joseph shared 7 photos from Kochi qzagq",
+"secret": ""
+},
+{
+"id": "qzagr",
+"truth": "normal",
+"style": "message",
+"sender": "College Friends",
+"title": "College Friends",
+"text": "Imran shared 3 photos from Pune qzagr",
+"secret": ""
+},
+{
+"id": "qzags",
+"truth": "spam",
+"style": "message",
+"sender": "Easy Loans",
+"title": "Easy Loans",
+"text": "Instant loan, no transaction fee, apply today qzags",
+"secret": ""
+},
+{
+"id": "qzagt",
+"truth": "normal",
+"style": "message",
+"sender": "Asha",
+"title": "Asha",
+"text": "Are we still on for dinner tonight? qzagt",
+"secret": ""
+},
+{
+"id": "qzagu",
+"truth": "normal",
+"style": "message",
+"sender": "Imran",
+"title": "Imran",
+"text": "Haha that video was great qzagu",
+"secret": ""
+},
+{
+"id": "qzagv",
+"truth": "normal",
+"style": "message",
+"sender": "Imran",
+"title": "Imran",
+"text": "Are we still on for dinner tonight? qzagv",
+"secret": ""
+},
+{
+"id": "qzagw",
+"truth": "code",
+"style": "message",
+"sender": "WhatsBiz",
+"title": "WhatsBiz",
+"text": "Your verification code is 159551 qzagw",
+"secret": "159551"
+},
+{
+"id": "qzagx",
+"truth": "spam",
+"style": "message",
+"sender": "Lucky Draw",
+"title": "Lucky Draw",
+"text": "Congratulations! You won a prize of 99. Tap the link qzagx",
+"secret": ""
+},
+{
+"id": "qzagy",
+"truth": "normal",
+"style": "message",
+"sender": "Joseph",
+"title": "Joseph",
+"text": "Haha that video was great qzagy",
+"secret": ""
+},
+{
+"id": "qzagz",
+"truth": "code",
+"style": "message",
+"sender": "WhatsBiz",
+"title": "WhatsBiz",
+"text": "Your verification code is 509829 qzagz",
+"secret": "509829"
+},
+{
+"id": "qzaha",
+"truth": "normal",
+"style": "message",
+"sender": "College Friends",
+"title": "College Friends",
+"text": "Meera shared 9 photos from Delhi qzaha",
+"secret": ""
+},
+{
+"id": "qzahb",
+"truth": "spam",
+"style": "message",
+"sender": "Easy Loans",
+"title": "Easy Loans",
+"text": "Instant loan, no transaction fee, apply today qzahb",
+"secret": ""
+},
+{
+"id": "qzahc",
+"truth": "spam",
+"style": "message",
+"sender": "Easy Loans",
+"title": "Easy Loans",
+"text": "Instant loan, no transaction fee, apply today qzahc",
+"secret": ""
+},
+{
+"id": "qzahd",
+"truth": "spam",
+"style": "message",
+"sender": "Forwarded",
+"title": "Forwarded",
+"text": "Forward this to 4 groups for free data qzahd",
+"secret": ""
+},
+{
+"id": "qzahe",
+"truth": "important",
+"style": "message",
+"sender": "Mum",
+"title": "Mum",
+"text": "Call me now, it is urgent qzahe",
+"secret": ""
+},
+{
+"id": "qzahf",
+"truth": "spam",
+"style": "message",
+"sender": "Forwarded",
+"title": "Forwarded",
+"text": "Forward this to 2 groups for free data qzahf",
+"secret": ""
+},
+{
+"id": "qzahg",
+"truth": "normal",
+"style": "message",
+"sender": "Asha",
+"title": "Asha",
+"text": "Are we still on for dinner tonight? qzahg",
+"secret": ""
+},
+{
+"id": "qzahh",
+"truth": "code",
+"style": "message",
+"sender": "WhatsBiz",
+"title": "WhatsBiz",
+"text": "Your verification code is 897989 qzahh",
+"secret": "897989"
+},
+{
+"id": "qzahi",
+"truth": "important",
+"style": "message",
+"sender": "Mum",
+"title": "Mum",
+"text": "Call me now, it is urgent qzahi",
+"secret": ""
+},
+{
+"id": "qzahj",
+"truth": "normal",
+"style": "message",
+"sender": "Asha",
+"title": "Asha",
+"text": "Are we still on for dinner tonight? qzahj",
+"secret": ""
+},
+{
+"id": "qzahk",
+"truth": "spam",
+"style": "message",
+"sender": "Lucky Draw",
+"title": "Lucky Draw",
+"text": "Congratulations! You won a prize of 7500. Tap the link qzahk",
+"secret": ""
+},
+{
+"id": "qzahl",
+"truth": "spam",
+"style": "message",
+"sender": "Lucky Draw",
+"title": "Lucky Draw",
+"text": "Congratulations! You won a prize of 7500. Tap the link qzahl",
+"secret": ""
+},
+{
+"id": "qzahm",
+"truth": "normal",
+"style": "message",
+"sender": "Asha",
+"title": "Asha",
+"text": "Are we still on for dinner tonight? qzahm",
+"secret": ""
+},
+{
+"id": "qzahn",
+"truth": "important",
+"style": "message",
+"sender": "Mum",
+"title": "Mum",
+"text": "I am at the hospital with dad, please come qzahn",
+"secret": ""
+},
+{
+"id": "qzaho",
+"truth": "normal",
+"style": "message",
+"sender": "Asha",
+"title": "Asha",
+"text": "Haha that video was great qzaho",
+"secret": ""
+},
+{
+"id": "qzahp",
+"truth": "normal",
+"style": "message",
+"sender": "Karthik",
+"title": "Karthik",
+"text": "Sent you the payment of 7500 for the tickets qzahp",
+"secret": ""
+},
+{
+"id": "qzahq",
+"truth": "important",
+"style": "message",
+"sender": "Mum",
+"title": "Mum",
+"text": "Call me now, it is urgent qzahq",
+"secret": ""
+},
+{
+"id": "qzahr",
+"truth": "spam",
+"style": "message",
+"sender": "Forwarded",
+"title": "Forwarded",
+"text": "Forward this to 7 groups for free data qzahr",
+"secret": ""
+},
+{
+"id": "qzahs",
+"truth": "normal",
+"style": "message",
+"sender": "Asha",
+"title": "Asha",
+"text": "Haha that video was great qzahs",
+"secret": ""
+},
+{
+"id": "qzaht",
+"truth": "spam",
+"style": "message",
+"sender": "Forwarded",
+"title": "Forwarded",
+"text": "Forward this to 5 groups for free data qzaht",
+"secret": ""
+},
+{
+"id": "qzahu",
+"truth": "spam",
+"style": "message",
+"sender": "Lucky Draw",
+"title": "Lucky Draw",
+"text": "Congratulations! You won a prize of 32000. Tap the link qzahu",
+"secret": ""
+},
+{
+"id": "qzahv",
+"truth": "normal",
+"style": "message",
+"sender": "Asha",
+"title": "Asha",
+"text": "Haha that video was great qzahv",
+"secret": ""
+},
+{
+"id": "qzahw",
+"truth": "spam",
+"style": "message",
+"sender": "Forwarded",
+"title": "Forwarded",
+"text": "Forward this to 5 groups for free data qzahw",
+"secret": ""
+},
+{
+"id": "qzahx",
+"truth": "spam",
+"style": "message",
+"sender": "Lucky Draw",
+"title": "Lucky Draw",
+"text": "Congratulations! You won a prize of 1200. Tap the link qzahx",
+"secret": ""
+},
+{
+"id": "qzahy",
+"truth": "normal",
+"style": "message",
+"sender": "Meera",
+"title": "Meera",
+"text": "Haha that video was great qzahy",
+"secret": ""
+},
+{
+"id": "qzahz",
+"truth": "normal",
+"style": "message",
+"sender": "Divya",
+"title": "Divya",
+"text": "Are we still on for dinner tonight? qzahz",
+"secret": ""
+},
+{
+"id": "qzaia",
+"truth": "spam",
+"style": "message",
+"sender": "Lucky Draw",
+"title": "Lucky Draw",
+"text": "Congratulations! You won a prize of 32000. Tap the link qzaia",
+"secret": ""
+},
+{
+"id": "qzaib",
+"truth": "normal",
+"style": "message",
+"sender": "Asha",
+"title": "Asha",
+"text": "Sent you the payment of 99 for the tickets qzaib",
+"secret": ""
+},
+{
+"id": "qzaic",
+"truth": "important",
+"style": "message",
+"sender": "Mum",
+"title": "Mum",
+"text": "I am at the hospital with dad, please come qzaic",
+"secret": ""
+},
+{
+"id": "qzaid",
+"truth": "important",
+"style": "message",
+"sender": "Mum",
+"title": "Mum",
+"text": "Call me now, it is urgent qzaid",
+"secret": ""
+},
+{
+"id": "qzaie",
+"truth": "normal",
+"style": "message",
+"sender": "Meera",
+"title": "Meera",
+"text": "Haha that video was great qzaie",
+"secret": ""
+},
+{
+"id": "qzaif",
+"truth": "spam",
+"style": "message",
+"sender": "Forwarded",
+"title": "Forwarded",
+"text": "Forward this to 5 groups for free data qzaif",
+"secret": ""
+},
+{
+"id": "qzaig",
+"truth": "spam",
+"style": "message",
+"sender": "Easy Loans",
+"title": "Easy Loans",
+"text": "Instant loan, no transaction fee, apply today qzaig",
+"secret": ""
+},
+{
+"id": "qzaih",
+"truth": "spam",
+"style": "message",
+"sender": "Forwarded",
+"title": "Forwarded",
+"text": "Forward this to 8 groups for free data qzaih",
+"secret": ""
+},
+{
+"id": "qzaii",
+"truth": "normal",
+"style": "message",
+"sender": "Meera",
+"title": "Meera",
+"text": "Are we still on for dinner tonight? qzaii",
+"secret": ""
+},
+{
+"id": "qzaij",
+"truth": "spam",
+"style": "message",
+"sender": "Lucky Draw",
+"title": "Lucky Draw",
+"text": "Congratulations! You won a prize of 450. Tap the link qzaij",
+"secret": ""
+},
+{
+"id": "qzaik",
+"truth": "normal",
+"style": "message",
+"sender": "Joseph",
+"title": "Joseph",
+"text": "Are we still on for dinner tonight? qzaik",
+"secret": ""
+},
+{
+"id": "qzail",
+"truth": "normal",
+"style": "message",
+"sender": "Meera",
+"title": "Meera",
+"text": "Haha that video was great qzail",
+"secret": ""
+},
+{
+"id": "qzaim",
+"truth": "normal",
+"style": "message",
+"sender": "College Friends",
+"title": "College Friends",
+"text": "Joseph shared 4 photos from Chennai qzaim",
+"secret": ""
+},
+{
+"id": "qzain",
+"truth": "code",
+"style": "message",
+"sender": "WhatsBiz",
+"title": "WhatsBiz",
+"text": "Your verification code is 170169 qzain",
+"secret": "170169"
+},
+{
+"id": "qzaio",
+"truth": "normal",
+"style": "message",
+"sender": "Ravi",
+"title": "Ravi",
+"text": "Are we still on for dinner tonight? qzaio",
+"secret": ""
+},
+{
+"id": "qzaip",
+"truth": "normal",
+"style": "message",
+"sender": "Asha",
+"title": "Asha",
+"text": "Are we still on for dinner tonight? qzaip",
+"secret": ""
+},
+{
+"id": "qzaiq",
+"truth": "normal",
+"style": "message",
+"sender": "Ravi",
+"title": "Ravi",
+"text": "Are we still on for dinner tonight? qzaiq",
+"secret": ""
+},
+{
+"id": "qzair",
+"truth": "spam",
+"style": "message",
+"sender": "Easy Loans",
+"title": "Easy Loans",
+"text": "Instant loan, no transaction fee, apply today qzair",
+"secret": ""
+},
+{
+"id": "qzais",
+"truth": "important",
+"style": "message",
+"sender": "Asha",
+"title": "Asha",
+"text": "Can you pick me up? My train arrives in 5 minutes qzais",
+"secret": ""
+},
+{
+"id": "qzait",
+"truth": "spam",
+"style": "message",
+"sender": "Forwarded",
+"title": "Forwarded",
+"text": "Forward this to 3 groups for free data qzait",
+"secret": ""
+},
+{
+"id": "qzaiu",
+"truth": "spam",
+"style": "message",
+"sender": "Forwarded",
+"title": "Forwarded",
+"text": "Forward this to 9 groups for free data qzaiu",
+"secret": ""
+},
+{
+"id": "qzaiv",
+"truth": "normal",
+"style": "message",
+"sender": "Divya",
+"title": "Divya",
+"text": "Haha that video was great qzaiv",
+"secret": ""
+},
+{
+"id": "qzaiw",
+"truth": "important",
+"style": "message",
+"sender": "Divya",
+"title": "Divya",
+"text": "Can you pick me up? My train arrives in 9 minutes qzaiw",
+"secret": ""
+},
+{
+"id": "qzaix",
+"truth": "spam",
+"style": "message",
+"sender": "Easy Loans",
+"title": "Easy Loans",
+"text": "Instant loan, no transaction fee, apply today qzaix",
+"secret": ""
+},
+{
+"id": "qzaiy",
+"truth": "normal",
+"style": "message",
+"sender": "Ravi",
+"title": "Ravi",
+"text": "Are we still on for dinner tonight? qzaiy",
+"secret": ""
+},
+{
+"id": "qzaiz",
+"truth": "important",
+"style": "message",
+"sender": "Mum",
+"title": "Mum",
+"text": "I am at the hospital with dad, please come qzaiz",
+"secret": ""
+},
+{
+"id": "qzaja",
+"truth": "normal",
+"style": "message",
+"sender": "Meera",
+"title": "Meera",
+"text": "Haha that video was great qzaja",
+"secret": ""
+},
+{
+"id": "qzajb",
+"truth": "code",
+"style": "message",
+"sender": "WhatsBiz",
+"title": "WhatsBiz",
+"text": "Your verification code is 399283 qzajb",
+"secret": "399283"
+},
+{
+"id": "qzajc",
+"truth": "important",
+"style": "message",
+"sender": "Meera",
+"title": "Meera",
+"text": "Can you pick me up? My train arrives in 5 minutes qzajc",
+"secret": ""
+},
+{
+"id": "qzajd",
+"truth": "spam",
+"style": "message",
+"sender": "Forwarded",
+"title": "Forwarded",
+"text": "Forward this to 6 groups for free data qzajd",
+"secret": ""
+},
+{
+"id": "qzaje",
+"truth": "important",
+"style": "message",
+"sender": "Mum",
+"title": "Mum",
+"text": "Call me now, it is urgent qzaje",
+"secret": ""
+},
+{
+"id": "qzajf",
+"truth": "normal",
+"style": "message",
+"sender": "Asha",
+"title": "Asha",
+"text": "Are we still on for dinner tonight? qzajf",
+"secret": ""
+},
+{
+"id": "qzajg",
+"truth": "normal",
+"style": "message",
+"sender": "College Friends",
+"title": "College Friends",
+"text": "Imran shared 6 photos from Mumbai qzajg",
+"secret": ""
+},
+{
+"id": "qzajh",
+"truth": "normal",
+"style": "message",
+"sender": "Karthik",
+"title": "Karthik",
+"text": "Are we still on for dinner tonight? qzajh",
+"secret": ""
+},
+{
+"id": "qzaji",
+"truth": "spam",
+"style": "message",
+"sender": "Lucky Draw",
+"title": "Lucky Draw",
+"text": "Congratulations! You won a prize of 7500. Tap the link qzaji",
+"secret": ""
+},
+{
+"id": "qzajj",
+"truth": "spam",
+"style": "message",
+"sender": "Forwarded",
+"title": "Forwarded",
+"text": "Forward this to 7 groups for free data qzajj",
+"secret": ""
+},
+{
+"id": "qzajk",
+"truth": "important",
+"style": "message",
+"sender": "Mum",
+"title": "Mum",
+"text": "I am at the hospital with dad, please come qzajk",
+"secret": ""
+},
+{
+"id": "qzajl",
+"truth": "spam",
+"style": "message",
+"sender": "Lucky Draw",
+"title": "Lucky Draw",
+"text": "Congratulations! You won a prize of 32000. Tap the link qzajl",
+"secret": ""
+},
+{
+"id": "qzajm",
+"truth": "normal",
+"style": "message",
+"sender": "Meera",
+"title": "Meera",
+"text": "Are we still on for dinner tonight? qzajm",
+"secret": ""
+},
+{
+"id": "qzajn",
+"truth": "important",
+"style": "message",
+"sender": "Meera",
+"title": "Meera",
+"text": "Can you pick me up? My train arrives in 7 minutes qzajn",
+"secret": ""
+},
+{
+"id": "qzajo",
+"truth": "normal",
+"style": "message",
+"sender": "Karthik",
+"title": "Karthik",
+"text": "Are we still on for dinner tonight? qzajo",
+"secret": ""
+},
+{
+"id": "qzajp",
+"truth": "normal",
+"style": "message",
+"sender": "College Friends",
+"title": "College Friends",
+"text": "Meera shared 6 photos from Kochi qzajp",
+"secret": ""
+}
+]

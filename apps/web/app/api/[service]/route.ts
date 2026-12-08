@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { refusal } from "../../../lib/auth";
 export const dynamic = "force-dynamic";
 type Context = { params: Promise<{ service: string }> };
 async function forward(req: NextRequest, ctx: Context) {
@@ -16,6 +17,15 @@ async function forward(req: NextRequest, ctx: Context) {
   const origin = req.headers.get("origin");
   if (origin && new URL(origin).host !== req.headers.get("host"))
     return new Response(null, { status: 403 });
+  // The phone holds a pairing capability and no browser session; creating one needs sign-in.
+  if (!(service === "pair" && req.method !== "POST")) {
+    const status = await refusal(req);
+    if (status)
+      return NextResponse.json(
+        { error: status === 401 ? "Sign in required" : "Sign-in is not configured" },
+        { status, headers: { "cache-control": "no-store" } },
+      );
+  }
   try {
     const headers: Record<string, string> = {
       "content-type": "application/json",

@@ -1,0 +1,542 @@
+[
+{
+"id": "qzami",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Who viewed you",
+"text": "Upgrade to Premium to see 4 viewers qzami",
+"secret": ""
+},
+{
+"id": "qzamj",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "5 jobs for you",
+"text": "New roles in Mumbai you may like qzamj",
+"secret": ""
+},
+{
+"id": "qzamk",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Interview invitation",
+"text": "Interview scheduled with a company in Pune qzamk",
+"secret": ""
+},
+{
+"id": "qzaml",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Interview invitation",
+"text": "Interview scheduled with a company in Mumbai qzaml",
+"secret": ""
+},
+{
+"id": "qzamm",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "New connection",
+"text": "Joseph accepted your invitation qzamm",
+"secret": ""
+},
+{
+"id": "qzamn",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Ace every interview",
+"text": "Buy our interview course at half price qzamn",
+"secret": ""
+},
+{
+"id": "qzamo",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Ace every interview",
+"text": "Buy our interview course at half price qzamo",
+"secret": ""
+},
+{
+"id": "qzamp",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Ace every interview",
+"text": "Buy our interview course at half price qzamp",
+"secret": ""
+},
+{
+"id": "qzamq",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Application viewed",
+"text": "Your application was viewed in Mumbai qzamq",
+"secret": ""
+},
+{
+"id": "qzamr",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "8 jobs for you",
+"text": "New roles in Delhi you may like qzamr",
+"secret": ""
+},
+{
+"id": "qzams",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Recruiter message",
+"text": "A recruiter replied to your application qzams",
+"secret": ""
+},
+{
+"id": "qzamt",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Application viewed",
+"text": "Your application was viewed in Mumbai qzamt",
+"secret": ""
+},
+{
+"id": "qzamu",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Ace every interview",
+"text": "Buy our interview course at half price qzamu",
+"secret": ""
+},
+{
+"id": "qzamv",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Recruiter message",
+"text": "A recruiter replied to your application qzamv",
+"secret": ""
+},
+{
+"id": "qzamw",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Interview invitation",
+"text": "Interview scheduled with a company in Kochi qzamw",
+"secret": ""
+},
+{
+"id": "qzamx",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "5 jobs for you",
+"text": "New roles in Delhi you may like qzamx",
+"secret": ""
+},
+{
+"id": "qzamy",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "4 jobs for you",
+"text": "New roles in Kochi you may like qzamy",
+"secret": ""
+},
+{
+"id": "qzamz",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Job offer",
+"text": "Your job offer letter is ready to sign qzamz",
+"secret": ""
+},
+{
+"id": "qzana",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Application viewed",
+"text": "Your application was viewed in Chennai qzana",
+"secret": ""
+},
+{
+"id": "qzanb",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Application viewed",
+"text": "Your application was viewed in Pune qzanb",
+"secret": ""
+},
+{
+"id": "qzanc",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "New connection",
+"text": "Divya accepted your invitation qzanc",
+"secret": ""
+},
+{
+"id": "qzand",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Application viewed",
+"text": "Your application was viewed in Chennai qzand",
+"secret": ""
+},
+{
+"id": "qzane",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Application viewed",
+"text": "Your application was viewed in Pune qzane",
+"secret": ""
+},
+{
+"id": "qzanf",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Recruiter message",
+"text": "A recruiter replied to your application qzanf",
+"secret": ""
+},
+{
+"id": "qzang",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Application viewed",
+"text": "Your application was viewed in Pune qzang",
+"secret": ""
+},
+{
+"id": "qzanh",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Job offer",
+"text": "Your job offer letter is ready to sign qzanh",
+"secret": ""
+},
+{
+"id": "qzani",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Application viewed",
+"text": "Your application was viewed in Delhi qzani",
+"secret": ""
+},
+{
+"id": "qzanj",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Who viewed you",
+"text": "Upgrade to Premium to see 2 viewers qzanj",
+"secret": ""
+},
+{
+"id": "qzank",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "4 jobs for you",
+"text": "New roles in Chennai you may like qzank",
+"secret": ""
+},
+{
+"id": "qzanl",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Application viewed",
+"text": "Your application was viewed in Delhi qzanl",
+"secret": ""
+},
+{
+"id": "qzanm",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "9 jobs for you",
+"text": "New roles in Pune you may like qzanm",
+"secret": ""
+},
+{
+"id": "qzann",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Application viewed",
+"text": "Your application was viewed in Pune qzann",
+"secret": ""
+},
+{
+"id": "qzano",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "New connection",
+"text": "Asha accepted your invitation qzano",
+"secret": ""
+},
+{
+"id": "qzanp",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Who viewed you",
+"text": "Upgrade to Premium to see 2 viewers qzanp",
+"secret": ""
+},
+{
+"id": "qzanq",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Interview invitation",
+"text": "Interview scheduled with a company in Mumbai qzanq",
+"secret": ""
+},
+{
+"id": "qzanr",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "4 jobs for you",
+"text": "New roles in Kochi you may like qzanr",
+"secret": ""
+},
+{
+"id": "qzans",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Application viewed",
+"text": "Your application was viewed in Chennai qzans",
+"secret": ""
+},
+{
+"id": "qzant",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "2 jobs for you",
+"text": "New roles in Mumbai you may like qzant",
+"secret": ""
+},
+{
+"id": "qzanu",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "7 jobs for you",
+"text": "New roles in Pune you may like qzanu",
+"secret": ""
+},
+{
+"id": "qzanv",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Recruiter message",
+"text": "A recruiter replied to your application qzanv",
+"secret": ""
+},
+{
+"id": "qzanw",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "New connection",
+"text": "Karthik accepted your invitation qzanw",
+"secret": ""
+},
+{
+"id": "qzanx",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Application viewed",
+"text": "Your application was viewed in Pune qzanx",
+"secret": ""
+},
+{
+"id": "qzany",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "New connection",
+"text": "Divya accepted your invitation qzany",
+"secret": ""
+},
+{
+"id": "qzanz",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "New connection",
+"text": "Karthik accepted your invitation qzanz",
+"secret": ""
+},
+{
+"id": "qzaoa",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Interview invitation",
+"text": "Interview scheduled with a company in Pune qzaoa",
+"secret": ""
+},
+{
+"id": "qzaob",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Application viewed",
+"text": "Your application was viewed in Pune qzaob",
+"secret": ""
+},
+{
+"id": "qzaoc",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Interview invitation",
+"text": "Interview scheduled with a company in Delhi qzaoc",
+"secret": ""
+},
+{
+"id": "qzaod",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Recruiter message",
+"text": "A recruiter replied to your application qzaod",
+"secret": ""
+},
+{
+"id": "qzaoe",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Interview invitation",
+"text": "Interview scheduled with a company in Pune qzaoe",
+"secret": ""
+},
+{
+"id": "qzaof",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Ace every interview",
+"text": "Buy our interview course at half price qzaof",
+"secret": ""
+},
+{
+"id": "qzaog",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "5 jobs for you",
+"text": "New roles in Chennai you may like qzaog",
+"secret": ""
+},
+{
+"id": "qzaoh",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Interview invitation",
+"text": "Interview scheduled with a company in Chennai qzaoh",
+"secret": ""
+},
+{
+"id": "qzaoi",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Recruiter message",
+"text": "A recruiter replied to your application qzaoi",
+"secret": ""
+},
+{
+"id": "qzaoj",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Job offer",
+"text": "Your job offer letter is ready to sign qzaoj",
+"secret": ""
+},
+{
+"id": "qzaok",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Interview invitation",
+"text": "Interview scheduled with a company in Mumbai qzaok",
+"secret": ""
+},
+{
+"id": "qzaol",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Application viewed",
+"text": "Your application was viewed in Chennai qzaol",
+"secret": ""
+},
+{
+"id": "qzaom",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "6 jobs for you",
+"text": "New roles in Delhi you may like qzaom",
+"secret": ""
+},
+{
+"id": "qzaon",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Application viewed",
+"text": "Your application was viewed in Delhi qzaon",
+"secret": ""
+},
+{
+"id": "qzaoo",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Recruiter message",
+"text": "A recruiter replied to your application qzaoo",
+"secret": ""
+},
+{
+"id": "qzaop",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "4 jobs for you",
+"text": "New roles in Delhi you may like qzaop",
+"secret": ""
+}
+]

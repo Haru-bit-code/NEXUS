@@ -1,192 +1,148 @@
 package dev.nexus.hub
 
+import android.content.ComponentName
 import android.content.Context
-import android.content.Intent
-import android.provider.Settings
 import android.os.Bundle
+import android.service.notification.NotificationListenerService
 import android.view.WindowManager
 import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
-import androidx.core.app.NotificationManagerCompat
-import androidx.compose.animation.core.*
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.Email
+import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.Notifications
+import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.*
-import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.*
+import androidx.core.app.NotificationManagerCompat
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 
-private val mist = Color(0xffebf1ed)
-private val sage = Color(0xffb9cabe)
-private val moss = Color(0xff81938a)
-private val pine = Color(0xff50605a)
-private val dark = Color(0xff2d2e2b)
-private val ink = Color(0xff121212)
-private val sections = listOf("Home","Alerts","Mail","Analytics","Settings")
+fun Context.hasNotificationAccess() = packageName in NotificationManagerCompat.getEnabledListenerPackages(this)
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         window.addFlags(WindowManager.LayoutParams.FLAG_SECURE)
+        window.statusBarColor = android.graphics.Color.rgb(0x1f, 0x43, 0x33)
+        window.navigationBarColor = android.graphics.Color.rgb(0x12, 0x12, 0x12)
+        // Someone who already used an earlier version goes straight to the app.
+        val returning = prefs().contains("onboarded") || prefs().contains("capture")
         if (!prefs().contains("interval")) ReviewWorker.schedule(this,30)
         setContent {
-            MaterialTheme(colorScheme = lightColorScheme(primary = pine, onPrimary = mist, surface = mist, onSurface = ink)) {
-                Hub(this,intent.getBooleanExtra("deviceInbox",false))
+            NexusTheme {
+                var intro by rememberSaveable { mutableStateOf(!returning) }
+                val mailSession = remember { MailSession() }
+                LiquidBackground {
+                    if (intro) Intro(this@MainActivity, mailSession) { prefs().edit().putBoolean("onboarded",true).apply(); intro = false }
+                    else Hub(this@MainActivity, intent.getBooleanExtra("deviceInbox",false), mailSession) { intro = true }
+                }
             }
         }
     }
-}
-@Composable private fun Mark() {
-    val transition = rememberInfiniteTransition(label="Liquid mark")
-    val flow by transition.animateFloat(0f,1f,infiniteRepeatable(tween(3500),RepeatMode.Reverse),label="Flow")
-    Canvas(Modifier.size(40.dp).clip(RoundedCornerShape(13.dp)).background(dark)) {
-        val w = size.width
-        val path = Path().apply {
-            moveTo(.23f*w,.69f*w)
-            cubicTo(.37f*w,.12f*w,(.38f+flow*.03f)*w,.29f*w,.50f*w,.5f*w)
-            cubicTo(.64f*w,.79f*w,.66f*w,.80f*w,.77f*w,.30f*w)
+    override fun onResume() {
+        super.onResume()
+        // Some phones drop the listener after an install or battery cleanup. Ask Android to reconnect it.
+        if (hasNotificationAccess() && NexusListener.live == null) {
+            NotificationListenerService.requestRebind(ComponentName(this,NexusListener::class.java))
         }
-        drawPath(path,sage,style=androidx.compose.ui.graphics.drawscope.Stroke(3.8.dp.toPx(),cap=StrokeCap.Round))
     }
 }
-@Composable private fun Panel(content: @Composable ColumnScope.()->Unit) {
-    Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(22.dp)).background(Brush.linearGradient(listOf(Color.White.copy(.84f),mist)))
-        .border(1.dp,Color.White,RoundedCornerShape(22.dp)).padding(18.dp),verticalArrangement=Arrangement.spacedBy(8.dp),content=content)
+
+/** What the screens read, refreshed from the local database. */
+data class Feed(val mode: String, val items: List<Item> = emptyList(), val points: List<Point> = emptyList(), val history: List<Run> = emptyList()) {
+    /** Sample data is dated, so its periods end at its newest entry. */
+    val now: Long get() = if (mode == "demo") points.maxOfOrNull { it.time } ?: System.currentTimeMillis() else System.currentTimeMillis()
 }
-@Composable private fun Heading(text: String) = Text(text,fontSize=24.sp,fontFamily=FontFamily.Serif,color=ink)
-@Composable private fun Hub(context: Context, deviceInbox: Boolean) {
+
+private val tabs = listOf("Home" to Icons.Filled.Home, "Alerts" to Icons.Filled.Notifications, "Mail" to Icons.Filled.Email,
+    "Analytics" to Glyphs.chart, "Settings" to Icons.Filled.Settings)
+
+@Composable private fun Hub(activity: ComponentActivity, deviceInbox: Boolean, mailSession: MailSession, showIntro: ()->Unit) {
     var page by rememberSaveable { mutableStateOf(if(deviceInbox) "Alerts" else "Home") }
-    var mode by rememberSaveable { mutableStateOf(if(deviceInbox) "device" else "demo") }
+    var section by rememberSaveable { mutableStateOf("") }
+    var mode by rememberSaveable { mutableStateOf(if(deviceInbox) "device" else activity.prefs().getString("mode","demo")!!) }
     var filter by rememberSaveable { mutableStateOf("All") }
-    var items by remember { mutableStateOf(emptyList<Item>()) }
-    var history by remember { mutableStateOf(emptyList<Run>()) }
-    val mailSession = remember { MailSession() }
-    val store = remember { Store.get(context) }
+    var query by rememberSaveable { mutableStateOf("") }
+    var span by rememberSaveable { mutableStateOf(Span.Day) }
+    var feed by remember { mutableStateOf(Feed(mode)) }
+    val store = remember { Store.get(activity) }
     LaunchedEffect(mode) {
-        items = emptyList()
-        withContext(Dispatchers.IO) { if (mode=="demo") store.seed(context) }
+        feed = Feed(mode)
+        withContext(Dispatchers.IO) { if (mode=="demo") store.seed(activity) }
         while(true) {
-            val read = withContext(Dispatchers.IO) { store.items(mode) to store.history() }
-            items = read.first; history = read.second
+            feed = withContext(Dispatchers.IO) { Feed(mode, store.items(mode), store.points(mode), store.history()) }
             delay(2000)
         }
     }
-    Column(Modifier.fillMaxSize().background(Brush.verticalGradient(listOf(sage,mist))).systemBarsPadding()) {
-        Row(Modifier.fillMaxWidth().padding(16.dp),horizontalArrangement=Arrangement.spacedBy(12.dp),verticalAlignment=Alignment.CenterVertically) {
-            Mark(); Text("NEXUS",Modifier.weight(1f),letterSpacing=3.sp); Text(if(mode=="demo") "Mock data" else "On device",color=pine)
-        }
-        Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal=16.dp),verticalArrangement=Arrangement.spacedBy(14.dp)) {
-            Text(if(page=="Home") "Signal overview" else page,fontSize=38.sp,fontFamily=FontFamily.Serif,color=ink)
-            when(page) {
-                "Settings" -> Controls(context,mode,{ mode=it },history,mailSession)
-                "Analytics" -> {
-                    Panel { Heading("Routing breakdown"); items.groupingBy { it.decision.lane }.eachCount().forEach { (lane,count) -> Text("$lane  ·  $count") }; Text("${items.size} recent decisions") }
-                    Panel { Heading("Router history"); items.take(20).forEach { Text("${it.title}  ·  ${it.decision.score}/100  ·  ${it.decision.lane}") } }
-                    WorkerHistory(history)
-                }
-                else -> {
-                    if(page=="Home") Panel {
-                        Text("PRIORITY INBOX",letterSpacing=2.sp,color=pine)
-                        Heading("${items.count { it.decision.lane=="priority" }} priority signals")
-                        Text("Scored at 80 or above",color=pine)
-                        TextButton(onClick={ page="Alerts"; filter="Priority" }) { Text("Review priority alerts →") }
-                    }
-                    if(page=="Alerts") Row(horizontalArrangement=Arrangement.spacedBy(6.dp)) {
-                        listOf("All","Priority","SMS").forEach { f -> FilterChip(selected=filter==f,onClick={filter=f},label={Text(f)}) }
-                    }
-                    val visible = items.filter { (page!="Mail" || it.channel=="mail") && (page!="Alerts" || when(filter) {
-                        "SMS" -> it.channel=="sms"; "Priority" -> it.decision.lane=="priority"; else -> true
-                    }) }
-                    if(page=="Mail" && mode=="device") Panel { Text(mailSession.summary ?: "Connect read-only Gmail in Settings to see your inbox counts.") }
-                    if(visible.isEmpty()) Text("No matching signals.",color=pine)
-                    visible.groupBy { it.thread }.forEach { (thread,messages) ->
-                        var expanded by rememberSaveable(thread) { mutableStateOf(false) }
-                        val first = messages.first()
-                        val highest = messages.maxBy { it.decision.score }
-                        Panel {
-                            Text(first.channel.uppercase()+"  /  "+first.source,color=pine,fontSize=12.sp)
-                            Heading(first.title)
-                            Text("${highest.decision.category}  ·  ${highest.decision.score}/100")
-                            if(messages.size>1) {
-                                TextButton(onClick={ expanded=!expanded }) { Text(if(expanded) "Collapse conversation" else "Open conversation (${messages.size})") }
-                                if(expanded) messages.drop(1).forEach { Text(it.title) }
-                            }
-                        }
-                    }
-                }
-            }
-            Spacer(Modifier.height(10.dp))
-        }
-        Row(Modifier.fillMaxWidth().background(dark).padding(vertical=6.dp)) {
-            sections.forEach { tab ->
-                Box(Modifier.weight(1f).heightIn(min=48.dp).clickable { page=tab },contentAlignment=Alignment.Center) {
-                    Text(tab,color=if(page==tab) Color.White else sage,fontSize=12.sp)
+    val select = { next: String -> mode = next; activity.prefs().edit().putString("mode",next).apply() }
+    fun open(tab: String, sub: String = "") { page = tab; section = sub; query = "" }
+    BackHandler(enabled = section.isNotEmpty() || page != "Home") { if (section.isNotEmpty()) section = "" else open("Home") }
+    Column(Modifier.fillMaxSize().systemBarsPadding()) {
+        Header(page, section, mode, back = { section = "" }, alerts = { filter = "Priority"; open("Alerts") })
+        key(page, section) {
+            LazyColumn(Modifier.weight(1f).fillMaxWidth().imePadding(), rememberLazyListState(),
+                PaddingValues(horizontal = 16.dp, vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                when (page) {
+                    "Home" -> home(activity, feed, { filter = it; open("Alerts") }, { open("Settings", it) })
+                    "Alerts" -> alerts(feed, filter, query, { filter = it }, { query = it })
+                    "Mail" -> mail(activity, feed, mailSession, query, { query = it }, { open("Settings", "Connected account") })
+                    "Analytics" -> analytics(feed, span) { span = it }
+                    else -> settings(activity, feed, section, mailSession, select, { section = it }, showIntro)
                 }
             }
         }
+        BottomBar(page) { open(it) }
     }
 }
-@Composable private fun WorkerHistory(history: List<Run>) {
-    Panel {
-        Heading("Worker history")
-        if(history.isEmpty()) Text("No device runs yet.")
-        history.forEach { Text(java.text.DateFormat.getDateTimeInstance().format(java.util.Date(it.time))+"  ·  "+it.status) }
-    }
-}
-@Composable private fun Controls(context: Context, mode: String, select: (String)->Unit, history: List<Run>, mailSession: MailSession) {
-    val prefs = context.prefs()
-    var mirror by remember { mutableStateOf(prefs.getBoolean("mirror",false)) }
-    val permit = androidx.activity.compose.rememberLauncherForActivityResult(
-        androidx.activity.result.contract.ActivityResultContracts.RequestPermission()
-    ) { granted -> mirror=granted; prefs.edit().putBoolean("mirror",granted).apply() }
-    var capture by remember { mutableStateOf(prefs.getBoolean("capture",false)) }
-    var interval by remember { mutableIntStateOf(prefs.getInt("interval",30)) }
-    var code by remember { mutableStateOf("") }
-    var status by remember { mutableStateOf("") }
-    var paired by remember { mutableStateOf(prefs.contains("pair")) }
-    Panel {
-        Heading("Inbox source")
-        Row { listOf("demo","device").forEach { key -> TextButton(onClick={select(key)}) { Text((if(key==mode) "● " else "")+if(key=="demo") "Mock data" else "This phone") } } }
-        Text("Save category, score and time for supported device alerts. Message text stays out of storage.")
-        Row(verticalAlignment=Alignment.CenterVertically) { Text("Local capture",Modifier.weight(1f)); Switch(checked=capture,onCheckedChange={capture=it;prefs.edit().putBoolean("capture",it).apply()}) }
-        Row(verticalAlignment=Alignment.CenterVertically) {
-            Text("Also notify for priority signals",Modifier.weight(1f))
-            Switch(checked=mirror,onCheckedChange={ enabled ->
-                if(enabled && android.os.Build.VERSION.SDK_INT >= 33 && context.checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS) != android.content.pm.PackageManager.PERMISSION_GRANTED)
-                    permit.launch(android.Manifest.permission.POST_NOTIFICATIONS)
-                else { mirror=enabled; prefs.edit().putBoolean("mirror",enabled).apply() }
-            })
+
+@Composable private fun Header(page: String, section: String, mode: String, back: ()->Unit, alerts: ()->Unit) {
+    Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(12.dp),
+        verticalAlignment = Alignment.CenterVertically) {
+        if (section.isNotEmpty()) IconButton(onClick = back) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Back") }
+        else if (page == "Home") NexusMark() else Tile(tabs.first { it.first == page }.second)
+        Column(Modifier.weight(1f)) {
+            val title = when { section.isNotEmpty() -> section; page == "Home" -> "NEXUS"; else -> page }
+            Text(title, fontSize = if (section.isNotEmpty()) 19.sp else 24.sp, fontWeight = FontWeight.Bold, letterSpacing = if (title == "NEXUS") 2.sp else 0.sp)
+            Note(when { section.isNotEmpty() -> "Settings"; page == "Home" -> "Communication Hub"; page == "Alerts" -> "Unified notifications"
+                page == "Mail" -> "Mail alerts and Gmail"; page == "Analytics" -> "Insights and trends"; else -> "Configure NEXUS" })
         }
-        TextButton(onClick={context.startActivity(Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS))}) { Text("Android notification access ↗") }
-        val access = context.packageName in NotificationManagerCompat.getEnabledListenerPackages(context)
-        Text(if(access) "System access granted" else "System access required",color=pine)
+        Text(if (mode == "demo") "Mock data" else "On device", Modifier.clip(CircleShape).background(Color.White.copy(.10f))
+            .padding(horizontal = 12.dp, vertical = 6.dp), fontSize = 12.sp, color = Nx.sage)
+        if (page == "Home") IconButton(onClick = alerts) { Icon(Icons.Filled.Notifications, "Priority alerts") }
     }
-    Panel {
-        Heading("Review interval")
-        Row { listOf(15,30,60).forEach { n -> TextButton(onClick={ReviewWorker.schedule(context,n);interval=n}) { Text((if(n==interval) "● " else "")+"$n min") } } }
-        TextButton(onClick={ReviewWorker.now(context)}) { Text("Run review now") }
+}
+
+@Composable private fun BottomBar(page: String, open: (String)->Unit) {
+    Row(Modifier.fillMaxWidth().padding(horizontal = 10.dp, vertical = 8.dp)) {
+        Glass(Modifier.fillMaxWidth(), padding = 6.dp) {
+            Row {
+                tabs.forEach { (name, icon) ->
+                    val on = page == name
+                    Column(Modifier.weight(1f).clip(RoundedCornerShape(16.dp)).background(if (on) Nx.mint.copy(.20f) else Color.Transparent)
+                        .clickable { open(name) }.heightIn(min = 52.dp).padding(vertical = 6.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
+                        Icon(icon, null, Modifier.size(21.dp), if (on) Nx.mint else Nx.sage)
+                        Text(name, fontSize = 11.sp, color = if (on) Nx.mist else Nx.sage, maxLines = 1)
+                    }
+                }
+            }
+        }
     }
-    Panel {
-        Heading("Laptop pairing")
-        Text("Share encrypted category totals from this phone. Pairing lasts 24 hours.")
-        if(!paired) {
-            OutlinedTextField(value=code,onValueChange={code=it.take(2048)},label={Text("Pairing code from laptop")})
-            Button(onClick={
-                runCatching { Sync.pair(context,code.trim()) }.onSuccess { paired=true;code="";status="Paired";ReviewWorker.now(context) }
-                    .onFailure { status="Check the complete pairing code." }
-            },enabled=code.isNotBlank()) { Text("Pair and share counts") }
-        } else TextButton(onClick={Sync.forget(context);paired=false;status="Sync stopped on this phone"}) { Text("Forget laptop") }
-        if(status.isNotEmpty()) Text(status)
-    }
-    Panel { Heading("Google account"); GoogleControls(context as ComponentActivity,mailSession) }
-    WorkerHistory(history)
 }

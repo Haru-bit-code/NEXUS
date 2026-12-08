@@ -1,0 +1,1352 @@
+[
+{
+"id": "qzaaa",
+"truth": "important",
+"style": "email",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline today for the quarterly report qzaaa",
+"secret": ""
+},
+{
+"id": "qzaab",
+"truth": "normal",
+"style": "email",
+"sender": "Team Calendar",
+"title": "Team Calendar",
+"text": "Standup notes and project handoff qzaab",
+"secret": ""
+},
+{
+"id": "qzaac",
+"truth": "important",
+"style": "email",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline today for the quarterly report qzaac",
+"secret": ""
+},
+{
+"id": "qzaad",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 90% off this weekend qzaad",
+"secret": ""
+},
+{
+"id": "qzaae",
+"truth": "normal",
+"style": "email",
+"sender": "Team Calendar",
+"title": "Team Calendar",
+"text": "Standup notes and project handoff qzaae",
+"secret": ""
+},
+{
+"id": "qzaaf",
+"truth": "spam",
+"style": "email",
+"sender": "Travel Deals",
+"title": "Travel Deals",
+"text": "Invoice-free holidays to Mumbai qzaaf",
+"secret": ""
+},
+{
+"id": "qzaag",
+"truth": "important",
+"style": "email",
+"sender": "City Bank",
+"title": "City Bank",
+"text": "Invoice and payment due reminder qzaag",
+"secret": ""
+},
+{
+"id": "qzaah",
+"truth": "normal",
+"style": "email",
+"sender": "Library",
+"title": "Library",
+"text": "Your book is due soon qzaah",
+"secret": ""
+},
+{
+"id": "qzaai",
+"truth": "spam",
+"style": "email",
+"sender": "Prize Desk",
+"title": "Prize Desk",
+"text": "You won a transaction bonus qzaai",
+"secret": ""
+},
+{
+"id": "qzaaj",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 40% off this weekend qzaaj",
+"secret": ""
+},
+{
+"id": "qzaak",
+"truth": "important",
+"style": "email",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Review requested: budget draft qzaak",
+"secret": ""
+},
+{
+"id": "qzaal",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 20% off this weekend qzaal",
+"secret": ""
+},
+{
+"id": "qzaam",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 70% off this weekend qzaam",
+"secret": ""
+},
+{
+"id": "qzaan",
+"truth": "important",
+"style": "email",
+"sender": "Talent Team",
+"title": "Talent Team",
+"text": "Interview invitation for next week qzaan",
+"secret": ""
+},
+{
+"id": "qzaao",
+"truth": "important",
+"style": "email",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline today for the quarterly report qzaao",
+"secret": ""
+},
+{
+"id": "qzaap",
+"truth": "normal",
+"style": "email",
+"sender": "Team Calendar",
+"title": "Team Calendar",
+"text": "Standup notes and project handoff qzaap",
+"secret": ""
+},
+{
+"id": "qzaaq",
+"truth": "spam",
+"style": "email",
+"sender": "Travel Deals",
+"title": "Travel Deals",
+"text": "Invoice-free holidays to Delhi qzaaq",
+"secret": ""
+},
+{
+"id": "qzaar",
+"truth": "normal",
+"style": "email",
+"sender": "Sana",
+"title": "Sana",
+"text": "Photos from Mumbai qzaar",
+"secret": ""
+},
+{
+"id": "qzaas",
+"truth": "important",
+"style": "email",
+"sender": "Account Security",
+"title": "Account Security",
+"text": "Security alert on your account qzaas",
+"secret": ""
+},
+{
+"id": "qzaat",
+"truth": "important",
+"style": "email",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Review requested: budget draft qzaat",
+"secret": ""
+},
+{
+"id": "qzaau",
+"truth": "code",
+"style": "email",
+"sender": "Login Service",
+"title": "Login Service",
+"text": "Your verification code is 958568 qzaau",
+"secret": "958568"
+},
+{
+"id": "qzaav",
+"truth": "spam",
+"style": "email",
+"sender": "Prize Desk",
+"title": "Prize Desk",
+"text": "You won a transaction bonus qzaav",
+"secret": ""
+},
+{
+"id": "qzaaw",
+"truth": "spam",
+"style": "email",
+"sender": "Course Hub",
+"title": "Course Hub",
+"text": "Crack any interview in 6 days qzaaw",
+"secret": ""
+},
+{
+"id": "qzaax",
+"truth": "normal",
+"style": "email",
+"sender": "Library",
+"title": "Library",
+"text": "Your book is due soon qzaax",
+"secret": ""
+},
+{
+"id": "qzaay",
+"truth": "spam",
+"style": "email",
+"sender": "Prize Desk",
+"title": "Prize Desk",
+"text": "You won a transaction bonus qzaay",
+"secret": ""
+},
+{
+"id": "qzaaz",
+"truth": "important",
+"style": "email",
+"sender": "City Bank",
+"title": "City Bank",
+"text": "Invoice and payment due reminder qzaaz",
+"secret": ""
+},
+{
+"id": "qzaba",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 60% off this weekend qzaba",
+"secret": ""
+},
+{
+"id": "qzabb",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 50% off this weekend qzabb",
+"secret": ""
+},
+{
+"id": "qzabc",
+"truth": "code",
+"style": "email",
+"sender": "Login Service",
+"title": "Login Service",
+"text": "Your verification code is 276938 qzabc",
+"secret": "276938"
+},
+{
+"id": "qzabd",
+"truth": "normal",
+"style": "email",
+"sender": "Library",
+"title": "Library",
+"text": "Your book is due soon qzabd",
+"secret": ""
+},
+{
+"id": "qzabe",
+"truth": "important",
+"style": "email",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Review requested: budget draft qzabe",
+"secret": ""
+},
+{
+"id": "qzabf",
+"truth": "normal",
+"style": "email",
+"sender": "City Power",
+"title": "City Power",
+"text": "Your electricity statement qzabf",
+"secret": ""
+},
+{
+"id": "qzabg",
+"truth": "normal",
+"style": "email",
+"sender": "Library",
+"title": "Library",
+"text": "Your book is due soon qzabg",
+"secret": ""
+},
+{
+"id": "qzabh",
+"truth": "normal",
+"style": "email",
+"sender": "Imran",
+"title": "Imran",
+"text": "Photos from Kochi qzabh",
+"secret": ""
+},
+{
+"id": "qzabi",
+"truth": "spam",
+"style": "email",
+"sender": "Course Hub",
+"title": "Course Hub",
+"text": "Crack any interview in 4 days qzabi",
+"secret": ""
+},
+{
+"id": "qzabj",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 60% off this weekend qzabj",
+"secret": ""
+},
+{
+"id": "qzabk",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 90% off this weekend qzabk",
+"secret": ""
+},
+{
+"id": "qzabl",
+"truth": "spam",
+"style": "email",
+"sender": "Course Hub",
+"title": "Course Hub",
+"text": "Crack any interview in 8 days qzabl",
+"secret": ""
+},
+{
+"id": "qzabm",
+"truth": "normal",
+"style": "email",
+"sender": "Team Calendar",
+"title": "Team Calendar",
+"text": "Standup notes and project handoff qzabm",
+"secret": ""
+},
+{
+"id": "qzabn",
+"truth": "important",
+"style": "email",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Review requested: budget draft qzabn",
+"secret": ""
+},
+{
+"id": "qzabo",
+"truth": "normal",
+"style": "email",
+"sender": "Imran",
+"title": "Imran",
+"text": "Photos from Chennai qzabo",
+"secret": ""
+},
+{
+"id": "qzabp",
+"truth": "normal",
+"style": "email",
+"sender": "Team Calendar",
+"title": "Team Calendar",
+"text": "Standup notes and project handoff qzabp",
+"secret": ""
+},
+{
+"id": "qzabq",
+"truth": "important",
+"style": "email",
+"sender": "City Bank",
+"title": "City Bank",
+"text": "Invoice and payment due reminder qzabq",
+"secret": ""
+},
+{
+"id": "qzabr",
+"truth": "important",
+"style": "email",
+"sender": "Talent Team",
+"title": "Talent Team",
+"text": "Interview invitation for next week qzabr",
+"secret": ""
+},
+{
+"id": "qzabs",
+"truth": "spam",
+"style": "email",
+"sender": "Course Hub",
+"title": "Course Hub",
+"text": "Crack any interview in 6 days qzabs",
+"secret": ""
+},
+{
+"id": "qzabt",
+"truth": "spam",
+"style": "email",
+"sender": "Travel Deals",
+"title": "Travel Deals",
+"text": "Invoice-free holidays to Pune qzabt",
+"secret": ""
+},
+{
+"id": "qzabu",
+"truth": "spam",
+"style": "email",
+"sender": "Prize Desk",
+"title": "Prize Desk",
+"text": "You won a transaction bonus qzabu",
+"secret": ""
+},
+{
+"id": "qzabv",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 80% off this weekend qzabv",
+"secret": ""
+},
+{
+"id": "qzabw",
+"truth": "important",
+"style": "email",
+"sender": "City Bank",
+"title": "City Bank",
+"text": "Invoice and payment due reminder qzabw",
+"secret": ""
+},
+{
+"id": "qzabx",
+"truth": "normal",
+"style": "email",
+"sender": "Team Calendar",
+"title": "Team Calendar",
+"text": "Standup notes and project handoff qzabx",
+"secret": ""
+},
+{
+"id": "qzaby",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 30% off this weekend qzaby",
+"secret": ""
+},
+{
+"id": "qzabz",
+"truth": "spam",
+"style": "email",
+"sender": "Prize Desk",
+"title": "Prize Desk",
+"text": "You won a transaction bonus qzabz",
+"secret": ""
+},
+{
+"id": "qzaca",
+"truth": "important",
+"style": "email",
+"sender": "Account Security",
+"title": "Account Security",
+"text": "Security alert on your account qzaca",
+"secret": ""
+},
+{
+"id": "qzacb",
+"truth": "spam",
+"style": "email",
+"sender": "Prize Desk",
+"title": "Prize Desk",
+"text": "You won a transaction bonus qzacb",
+"secret": ""
+},
+{
+"id": "qzacc",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 90% off this weekend qzacc",
+"secret": ""
+},
+{
+"id": "qzacd",
+"truth": "spam",
+"style": "email",
+"sender": "Travel Deals",
+"title": "Travel Deals",
+"text": "Invoice-free holidays to Mumbai qzacd",
+"secret": ""
+},
+{
+"id": "qzace",
+"truth": "spam",
+"style": "email",
+"sender": "Travel Deals",
+"title": "Travel Deals",
+"text": "Invoice-free holidays to Chennai qzace",
+"secret": ""
+},
+{
+"id": "qzacf",
+"truth": "normal",
+"style": "email",
+"sender": "Library",
+"title": "Library",
+"text": "Your book is due soon qzacf",
+"secret": ""
+},
+{
+"id": "qzacg",
+"truth": "important",
+"style": "email",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Review requested: budget draft qzacg",
+"secret": ""
+},
+{
+"id": "qzach",
+"truth": "spam",
+"style": "email",
+"sender": "Course Hub",
+"title": "Course Hub",
+"text": "Crack any interview in 6 days qzach",
+"secret": ""
+},
+{
+"id": "qzaci",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 60% off this weekend qzaci",
+"secret": ""
+},
+{
+"id": "qzacj",
+"truth": "important",
+"style": "email",
+"sender": "Talent Team",
+"title": "Talent Team",
+"text": "Interview invitation for next week qzacj",
+"secret": ""
+},
+{
+"id": "qzack",
+"truth": "code",
+"style": "email",
+"sender": "Login Service",
+"title": "Login Service",
+"text": "Your verification code is 647066 qzack",
+"secret": "647066"
+},
+{
+"id": "qzacl",
+"truth": "normal",
+"style": "email",
+"sender": "Team Calendar",
+"title": "Team Calendar",
+"text": "Standup notes and project handoff qzacl",
+"secret": ""
+},
+{
+"id": "qzacm",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 40% off this weekend qzacm",
+"secret": ""
+},
+{
+"id": "qzacn",
+"truth": "spam",
+"style": "email",
+"sender": "Prize Desk",
+"title": "Prize Desk",
+"text": "You won a transaction bonus qzacn",
+"secret": ""
+},
+{
+"id": "qzaco",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 60% off this weekend qzaco",
+"secret": ""
+},
+{
+"id": "qzacp",
+"truth": "normal",
+"style": "email",
+"sender": "Sana",
+"title": "Sana",
+"text": "Photos from Chennai qzacp",
+"secret": ""
+},
+{
+"id": "qzacq",
+"truth": "normal",
+"style": "email",
+"sender": "Karthik",
+"title": "Karthik",
+"text": "Photos from Delhi qzacq",
+"secret": ""
+},
+{
+"id": "qzacr",
+"truth": "important",
+"style": "email",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Review requested: budget draft qzacr",
+"secret": ""
+},
+{
+"id": "qzacs",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 90% off this weekend qzacs",
+"secret": ""
+},
+{
+"id": "qzact",
+"truth": "normal",
+"style": "email",
+"sender": "Library",
+"title": "Library",
+"text": "Your book is due soon qzact",
+"secret": ""
+},
+{
+"id": "qzacu",
+"truth": "important",
+"style": "email",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Review requested: budget draft qzacu",
+"secret": ""
+},
+{
+"id": "qzacv",
+"truth": "spam",
+"style": "email",
+"sender": "Prize Desk",
+"title": "Prize Desk",
+"text": "You won a transaction bonus qzacv",
+"secret": ""
+},
+{
+"id": "qzacw",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 90% off this weekend qzacw",
+"secret": ""
+},
+{
+"id": "qzacx",
+"truth": "normal",
+"style": "email",
+"sender": "Library",
+"title": "Library",
+"text": "Your book is due soon qzacx",
+"secret": ""
+},
+{
+"id": "qzacy",
+"truth": "important",
+"style": "email",
+"sender": "Talent Team",
+"title": "Talent Team",
+"text": "Interview invitation for next week qzacy",
+"secret": ""
+},
+{
+"id": "qzacz",
+"truth": "important",
+"style": "email",
+"sender": "Talent Team",
+"title": "Talent Team",
+"text": "Interview invitation for next week qzacz",
+"secret": ""
+},
+{
+"id": "qzada",
+"truth": "normal",
+"style": "email",
+"sender": "Team Calendar",
+"title": "Team Calendar",
+"text": "Standup notes and project handoff qzada",
+"secret": ""
+},
+{
+"id": "qzadb",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 60% off this weekend qzadb",
+"secret": ""
+},
+{
+"id": "qzadc",
+"truth": "spam",
+"style": "email",
+"sender": "Course Hub",
+"title": "Course Hub",
+"text": "Crack any interview in 2 days qzadc",
+"secret": ""
+},
+{
+"id": "qzadd",
+"truth": "important",
+"style": "email",
+"sender": "Account Security",
+"title": "Account Security",
+"text": "Security alert on your account qzadd",
+"secret": ""
+},
+{
+"id": "qzade",
+"truth": "spam",
+"style": "email",
+"sender": "Course Hub",
+"title": "Course Hub",
+"text": "Crack any interview in 9 days qzade",
+"secret": ""
+},
+{
+"id": "qzadf",
+"truth": "normal",
+"style": "email",
+"sender": "Library",
+"title": "Library",
+"text": "Your book is due soon qzadf",
+"secret": ""
+},
+{
+"id": "qzadg",
+"truth": "important",
+"style": "email",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline today for the quarterly report qzadg",
+"secret": ""
+},
+{
+"id": "qzadh",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 20% off this weekend qzadh",
+"secret": ""
+},
+{
+"id": "qzadi",
+"truth": "code",
+"style": "email",
+"sender": "Login Service",
+"title": "Login Service",
+"text": "Your verification code is 625672 qzadi",
+"secret": "625672"
+},
+{
+"id": "qzadj",
+"truth": "important",
+"style": "email",
+"sender": "Account Security",
+"title": "Account Security",
+"text": "Security alert on your account qzadj",
+"secret": ""
+},
+{
+"id": "qzadk",
+"truth": "normal",
+"style": "email",
+"sender": "Team Calendar",
+"title": "Team Calendar",
+"text": "Standup notes and project handoff qzadk",
+"secret": ""
+},
+{
+"id": "qzadl",
+"truth": "spam",
+"style": "email",
+"sender": "Travel Deals",
+"title": "Travel Deals",
+"text": "Invoice-free holidays to Mumbai qzadl",
+"secret": ""
+},
+{
+"id": "qzadm",
+"truth": "important",
+"style": "email",
+"sender": "Talent Team",
+"title": "Talent Team",
+"text": "Interview invitation for next week qzadm",
+"secret": ""
+},
+{
+"id": "qzadn",
+"truth": "spam",
+"style": "email",
+"sender": "Prize Desk",
+"title": "Prize Desk",
+"text": "You won a transaction bonus qzadn",
+"secret": ""
+},
+{
+"id": "qzado",
+"truth": "normal",
+"style": "email",
+"sender": "Karthik",
+"title": "Karthik",
+"text": "Photos from Chennai qzado",
+"secret": ""
+},
+{
+"id": "qzadp",
+"truth": "normal",
+"style": "email",
+"sender": "Ravi",
+"title": "Ravi",
+"text": "Photos from Mumbai qzadp",
+"secret": ""
+},
+{
+"id": "qzadq",
+"truth": "spam",
+"style": "email",
+"sender": "Course Hub",
+"title": "Course Hub",
+"text": "Crack any interview in 3 days qzadq",
+"secret": ""
+},
+{
+"id": "qzadr",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 20% off this weekend qzadr",
+"secret": ""
+},
+{
+"id": "qzads",
+"truth": "spam",
+"style": "email",
+"sender": "Prize Desk",
+"title": "Prize Desk",
+"text": "You won a transaction bonus qzads",
+"secret": ""
+},
+{
+"id": "qzadt",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 70% off this weekend qzadt",
+"secret": ""
+},
+{
+"id": "qzadu",
+"truth": "code",
+"style": "email",
+"sender": "Login Service",
+"title": "Login Service",
+"text": "Your verification code is 491461 qzadu",
+"secret": "491461"
+},
+{
+"id": "qzadv",
+"truth": "spam",
+"style": "email",
+"sender": "Prize Desk",
+"title": "Prize Desk",
+"text": "You won a transaction bonus qzadv",
+"secret": ""
+},
+{
+"id": "qzadw",
+"truth": "important",
+"style": "email",
+"sender": "Account Security",
+"title": "Account Security",
+"text": "Security alert on your account qzadw",
+"secret": ""
+},
+{
+"id": "qzadx",
+"truth": "normal",
+"style": "email",
+"sender": "Team Calendar",
+"title": "Team Calendar",
+"text": "Standup notes and project handoff qzadx",
+"secret": ""
+},
+{
+"id": "qzady",
+"truth": "important",
+"style": "email",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline today for the quarterly report qzady",
+"secret": ""
+},
+{
+"id": "qzadz",
+"truth": "important",
+"style": "email",
+"sender": "Account Security",
+"title": "Account Security",
+"text": "Security alert on your account qzadz",
+"secret": ""
+},
+{
+"id": "qzaea",
+"truth": "spam",
+"style": "email",
+"sender": "Prize Desk",
+"title": "Prize Desk",
+"text": "You won a transaction bonus qzaea",
+"secret": ""
+},
+{
+"id": "qzaeb",
+"truth": "important",
+"style": "email",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Review requested: budget draft qzaeb",
+"secret": ""
+},
+{
+"id": "qzaec",
+"truth": "normal",
+"style": "email",
+"sender": "City Power",
+"title": "City Power",
+"text": "Your electricity statement qzaec",
+"secret": ""
+},
+{
+"id": "qzaed",
+"truth": "spam",
+"style": "email",
+"sender": "Travel Deals",
+"title": "Travel Deals",
+"text": "Invoice-free holidays to Kochi qzaed",
+"secret": ""
+},
+{
+"id": "qzaee",
+"truth": "normal",
+"style": "email",
+"sender": "Library",
+"title": "Library",
+"text": "Your book is due soon qzaee",
+"secret": ""
+},
+{
+"id": "qzaef",
+"truth": "spam",
+"style": "email",
+"sender": "Travel Deals",
+"title": "Travel Deals",
+"text": "Invoice-free holidays to Pune qzaef",
+"secret": ""
+},
+{
+"id": "qzaeg",
+"truth": "spam",
+"style": "email",
+"sender": "Prize Desk",
+"title": "Prize Desk",
+"text": "You won a transaction bonus qzaeg",
+"secret": ""
+},
+{
+"id": "qzaeh",
+"truth": "normal",
+"style": "email",
+"sender": "Team Calendar",
+"title": "Team Calendar",
+"text": "Standup notes and project handoff qzaeh",
+"secret": ""
+},
+{
+"id": "qzaei",
+"truth": "important",
+"style": "email",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Review requested: budget draft qzaei",
+"secret": ""
+},
+{
+"id": "qzaej",
+"truth": "spam",
+"style": "email",
+"sender": "Prize Desk",
+"title": "Prize Desk",
+"text": "You won a transaction bonus qzaej",
+"secret": ""
+},
+{
+"id": "qzaek",
+"truth": "spam",
+"style": "email",
+"sender": "Course Hub",
+"title": "Course Hub",
+"text": "Crack any interview in 6 days qzaek",
+"secret": ""
+},
+{
+"id": "qzael",
+"truth": "important",
+"style": "email",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline today for the quarterly report qzael",
+"secret": ""
+},
+{
+"id": "qzaem",
+"truth": "normal",
+"style": "email",
+"sender": "Ravi",
+"title": "Ravi",
+"text": "Photos from Chennai qzaem",
+"secret": ""
+},
+{
+"id": "qzaen",
+"truth": "normal",
+"style": "email",
+"sender": "Team Calendar",
+"title": "Team Calendar",
+"text": "Standup notes and project handoff qzaen",
+"secret": ""
+},
+{
+"id": "qzaeo",
+"truth": "normal",
+"style": "email",
+"sender": "Karthik",
+"title": "Karthik",
+"text": "Photos from Pune qzaeo",
+"secret": ""
+},
+{
+"id": "qzaep",
+"truth": "normal",
+"style": "email",
+"sender": "Karthik",
+"title": "Karthik",
+"text": "Photos from Pune qzaep",
+"secret": ""
+},
+{
+"id": "qzaeq",
+"truth": "spam",
+"style": "email",
+"sender": "Course Hub",
+"title": "Course Hub",
+"text": "Crack any interview in 3 days qzaeq",
+"secret": ""
+},
+{
+"id": "qzaer",
+"truth": "normal",
+"style": "email",
+"sender": "Meera",
+"title": "Meera",
+"text": "Photos from Mumbai qzaer",
+"secret": ""
+},
+{
+"id": "qzaes",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 90% off this weekend qzaes",
+"secret": ""
+},
+{
+"id": "qzaet",
+"truth": "code",
+"style": "email",
+"sender": "Login Service",
+"title": "Login Service",
+"text": "Your verification code is 857206 qzaet",
+"secret": "857206"
+},
+{
+"id": "qzaeu",
+"truth": "important",
+"style": "email",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline today for the quarterly report qzaeu",
+"secret": ""
+},
+{
+"id": "qzaev",
+"truth": "spam",
+"style": "email",
+"sender": "Course Hub",
+"title": "Course Hub",
+"text": "Crack any interview in 5 days qzaev",
+"secret": ""
+},
+{
+"id": "qzaew",
+"truth": "important",
+"style": "email",
+"sender": "Talent Team",
+"title": "Talent Team",
+"text": "Interview invitation for next week qzaew",
+"secret": ""
+},
+{
+"id": "qzaex",
+"truth": "normal",
+"style": "email",
+"sender": "City Power",
+"title": "City Power",
+"text": "Your electricity statement qzaex",
+"secret": ""
+},
+{
+"id": "qzaey",
+"truth": "important",
+"style": "email",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline today for the quarterly report qzaey",
+"secret": ""
+},
+{
+"id": "qzaez",
+"truth": "spam",
+"style": "email",
+"sender": "Course Hub",
+"title": "Course Hub",
+"text": "Crack any interview in 3 days qzaez",
+"secret": ""
+},
+{
+"id": "qzafa",
+"truth": "normal",
+"style": "email",
+"sender": "City Power",
+"title": "City Power",
+"text": "Your electricity statement qzafa",
+"secret": ""
+},
+{
+"id": "qzafb",
+"truth": "spam",
+"style": "email",
+"sender": "Prize Desk",
+"title": "Prize Desk",
+"text": "You won a transaction bonus qzafb",
+"secret": ""
+},
+{
+"id": "qzafc",
+"truth": "spam",
+"style": "email",
+"sender": "Course Hub",
+"title": "Course Hub",
+"text": "Crack any interview in 9 days qzafc",
+"secret": ""
+},
+{
+"id": "qzafd",
+"truth": "important",
+"style": "email",
+"sender": "Account Security",
+"title": "Account Security",
+"text": "Security alert on your account qzafd",
+"secret": ""
+},
+{
+"id": "qzafe",
+"truth": "normal",
+"style": "email",
+"sender": "Team Calendar",
+"title": "Team Calendar",
+"text": "Standup notes and project handoff qzafe",
+"secret": ""
+},
+{
+"id": "qzaff",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 50% off this weekend qzaff",
+"secret": ""
+},
+{
+"id": "qzafg",
+"truth": "normal",
+"style": "email",
+"sender": "Team Calendar",
+"title": "Team Calendar",
+"text": "Standup notes and project handoff qzafg",
+"secret": ""
+},
+{
+"id": "qzafh",
+"truth": "spam",
+"style": "email",
+"sender": "Travel Deals",
+"title": "Travel Deals",
+"text": "Invoice-free holidays to Kochi qzafh",
+"secret": ""
+},
+{
+"id": "qzafi",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 90% off this weekend qzafi",
+"secret": ""
+},
+{
+"id": "qzafj",
+"truth": "spam",
+"style": "email",
+"sender": "Course Hub",
+"title": "Course Hub",
+"text": "Crack any interview in 9 days qzafj",
+"secret": ""
+},
+{
+"id": "qzafk",
+"truth": "normal",
+"style": "email",
+"sender": "Team Calendar",
+"title": "Team Calendar",
+"text": "Standup notes and project handoff qzafk",
+"secret": ""
+},
+{
+"id": "qzafl",
+"truth": "important",
+"style": "email",
+"sender": "Account Security",
+"title": "Account Security",
+"text": "Security alert on your account qzafl",
+"secret": ""
+},
+{
+"id": "qzafm",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 20% off this weekend qzafm",
+"secret": ""
+},
+{
+"id": "qzafn",
+"truth": "normal",
+"style": "email",
+"sender": "Library",
+"title": "Library",
+"text": "Your book is due soon qzafn",
+"secret": ""
+},
+{
+"id": "qzafo",
+"truth": "normal",
+"style": "email",
+"sender": "Library",
+"title": "Library",
+"text": "Your book is due soon qzafo",
+"secret": ""
+},
+{
+"id": "qzafp",
+"truth": "normal",
+"style": "email",
+"sender": "Team Calendar",
+"title": "Team Calendar",
+"text": "Standup notes and project handoff qzafp",
+"secret": ""
+},
+{
+"id": "qzafq",
+"truth": "normal",
+"style": "email",
+"sender": "Team Calendar",
+"title": "Team Calendar",
+"text": "Standup notes and project handoff qzafq",
+"secret": ""
+},
+{
+"id": "qzafr",
+"truth": "normal",
+"style": "email",
+"sender": "Ravi",
+"title": "Ravi",
+"text": "Photos from Chennai qzafr",
+"secret": ""
+},
+{
+"id": "qzafs",
+"truth": "normal",
+"style": "email",
+"sender": "City Power",
+"title": "City Power",
+"text": "Your electricity statement qzafs",
+"secret": ""
+},
+{
+"id": "qzaft",
+"truth": "spam",
+"style": "email",
+"sender": "Mega Mart",
+"title": "Mega Mart",
+"text": "Flat 40% off this weekend qzaft",
+"secret": ""
+}
+]

@@ -14,7 +14,8 @@
     "web": "npm run dev -w @nexus/web -- -p 4310",
     "api": ".venv/bin/python -m uvicorn backend.nexus.main:app --host 127.0.0.1 --port 4101",
     "test": ".venv/bin/python -m unittest discover -s backend/tests -v",
-    "test:integration": "node --test tests/live.integration.mjs"
+    "test:integration": "node --test tests/live.integration.mjs",
+    "test:web": "node --experimental-strip-types --test tests/classify.test.mjs tests/auth.integration.mjs"
   },
   "devDependencies": {
     "@types/node": "22.20.5",

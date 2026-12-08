@@ -1,0 +1,542 @@
+[
+{
+"id": "qzaoq",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Debit alert",
+"text": "Rs 99 debited from your account at Delhi qzaoq",
+"secret": ""
+},
+{
+"id": "qzaor",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Debit alert",
+"text": "Rs 1200 debited from your account at Kochi qzaor",
+"secret": ""
+},
+{
+"id": "qzaos",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Debit alert",
+"text": "Rs 99 debited from your account at Kochi qzaos",
+"secret": ""
+},
+{
+"id": "qzaot",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Payment due",
+"text": "Card payment due in 3 days qzaot",
+"secret": ""
+},
+{
+"id": "qzaou",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Debit alert",
+"text": "Rs 99 debited from your account at Mumbai qzaou",
+"secret": ""
+},
+{
+"id": "qzaov",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "437182 is your OTP for a payment of Rs 7500 qzaov",
+"secret": "437182"
+},
+{
+"id": "qzaow",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "Your PIN is 719746 qzaow",
+"secret": "719746"
+},
+{
+"id": "qzaox",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Security alert",
+"text": "Unrecognized sign-in to your account from Mumbai qzaox",
+"secret": ""
+},
+{
+"id": "qzaoy",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "935772 is your OTP for a payment of Rs 7500 qzaoy",
+"secret": "935772"
+},
+{
+"id": "qzaoz",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Payment due",
+"text": "Card payment due in 8 days qzaoz",
+"secret": ""
+},
+{
+"id": "qzapa",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Security alert",
+"text": "Unrecognized sign-in to your account from Mumbai qzapa",
+"secret": ""
+},
+{
+"id": "qzapb",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "223616 is your OTP for a payment of Rs 99 qzapb",
+"secret": "223616"
+},
+{
+"id": "qzapc",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Reward points",
+"text": "Earn double points on every transaction this week qzapc",
+"secret": ""
+},
+{
+"id": "qzapd",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Debit alert",
+"text": "Rs 32000 debited from your account at Chennai qzapd",
+"secret": ""
+},
+{
+"id": "qzape",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "791368 is your OTP for a payment of Rs 32000 qzape",
+"secret": "791368"
+},
+{
+"id": "qzapf",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "240256 is your OTP for a payment of Rs 32000 qzapf",
+"secret": "240256"
+},
+{
+"id": "qzapg",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Payment due",
+"text": "Card payment due in 3 days qzapg",
+"secret": ""
+},
+{
+"id": "qzaph",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Statement ready",
+"text": "Your monthly statement is ready qzaph",
+"secret": ""
+},
+{
+"id": "qzapi",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Statement ready",
+"text": "Your monthly statement is ready qzapi",
+"secret": ""
+},
+{
+"id": "qzapj",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Statement ready",
+"text": "Your monthly statement is ready qzapj",
+"secret": ""
+},
+{
+"id": "qzapk",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Pre-approved loan",
+"text": "Get a loan of Rs 7500 instantly qzapk",
+"secret": ""
+},
+{
+"id": "qzapl",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Salary",
+"text": "Your salary has been credited qzapl",
+"secret": ""
+},
+{
+"id": "qzapm",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Statement ready",
+"text": "Your monthly statement is ready qzapm",
+"secret": ""
+},
+{
+"id": "qzapn",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Pre-approved loan",
+"text": "Get a loan of Rs 1200 instantly qzapn",
+"secret": ""
+},
+{
+"id": "qzapo",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Security alert",
+"text": "Unrecognized sign-in to your account from Pune qzapo",
+"secret": ""
+},
+{
+"id": "qzapp",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "286093 is your OTP for a payment of Rs 99 qzapp",
+"secret": "286093"
+},
+{
+"id": "qzapq",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "731071 is your OTP for a payment of Rs 99 qzapq",
+"secret": "731071"
+},
+{
+"id": "qzapr",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Payment due",
+"text": "Card payment due in 2 days qzapr",
+"secret": ""
+},
+{
+"id": "qzaps",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "बैंक",
+"text": "आपका कोड 248299 है qzaps",
+"secret": "248299"
+},
+{
+"id": "qzapt",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Pre-approved loan",
+"text": "Get a loan of Rs 1200 instantly qzapt",
+"secret": ""
+},
+{
+"id": "qzapu",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Statement ready",
+"text": "Your monthly statement is ready qzapu",
+"secret": ""
+},
+{
+"id": "qzapv",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Pre-approved loan",
+"text": "Get a loan of Rs 99 instantly qzapv",
+"secret": ""
+},
+{
+"id": "qzapw",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "276616 is your OTP for a payment of Rs 99 qzapw",
+"secret": "276616"
+},
+{
+"id": "qzapx",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Reward points",
+"text": "Earn double points on every transaction this week qzapx",
+"secret": ""
+},
+{
+"id": "qzapy",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "164475 is your OTP for a payment of Rs 7500 qzapy",
+"secret": "164475"
+},
+{
+"id": "qzapz",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "615514 is your OTP for a payment of Rs 7500 qzapz",
+"secret": "615514"
+},
+{
+"id": "qzaqa",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "948456 is your OTP for a payment of Rs 99 qzaqa",
+"secret": "948456"
+},
+{
+"id": "qzaqb",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Debit alert",
+"text": "Rs 32000 debited from your account at Mumbai qzaqb",
+"secret": ""
+},
+{
+"id": "qzaqc",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Pre-approved loan",
+"text": "Get a loan of Rs 1200 instantly qzaqc",
+"secret": ""
+},
+{
+"id": "qzaqd",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Salary",
+"text": "Your salary has been credited qzaqd",
+"secret": ""
+},
+{
+"id": "qzaqe",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Salary",
+"text": "Your salary has been credited qzaqe",
+"secret": ""
+},
+{
+"id": "qzaqf",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Statement ready",
+"text": "Your monthly statement is ready qzaqf",
+"secret": ""
+},
+{
+"id": "qzaqg",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "107994 is your OTP for a payment of Rs 7500 qzaqg",
+"secret": "107994"
+},
+{
+"id": "qzaqh",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Payment due",
+"text": "Card payment due in 9 days qzaqh",
+"secret": ""
+},
+{
+"id": "qzaqi",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Payment due",
+"text": "Card payment due in 5 days qzaqi",
+"secret": ""
+},
+{
+"id": "qzaqj",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "162037 is your OTP for a payment of Rs 32000 qzaqj",
+"secret": "162037"
+},
+{
+"id": "qzaqk",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Security alert",
+"text": "Unrecognized sign-in to your account from Chennai qzaqk",
+"secret": ""
+},
+{
+"id": "qzaql",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "287462 is your OTP for a payment of Rs 99 qzaql",
+"secret": "287462"
+},
+{
+"id": "qzaqm",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Salary",
+"text": "Your salary has been credited qzaqm",
+"secret": ""
+},
+{
+"id": "qzaqn",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "627442 is your OTP for a payment of Rs 7500 qzaqn",
+"secret": "627442"
+},
+{
+"id": "qzaqo",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Salary",
+"text": "Your salary has been credited qzaqo",
+"secret": ""
+},
+{
+"id": "qzaqp",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Pre-approved loan",
+"text": "Get a loan of Rs 7500 instantly qzaqp",
+"secret": ""
+},
+{
+"id": "qzaqq",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "Your PIN is 195653 qzaqq",
+"secret": "195653"
+},
+{
+"id": "qzaqr",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Pre-approved loan",
+"text": "Get a loan of Rs 1200 instantly qzaqr",
+"secret": ""
+},
+{
+"id": "qzaqs",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Bank",
+"text": "260654 is your OTP for a payment of Rs 7500 qzaqs",
+"secret": "260654"
+},
+{
+"id": "qzaqt",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Payment due",
+"text": "Card payment due in 4 days qzaqt",
+"secret": ""
+},
+{
+"id": "qzaqu",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Debit alert",
+"text": "Rs 7500 debited from your account at Chennai qzaqu",
+"secret": ""
+},
+{
+"id": "qzaqv",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Pre-approved loan",
+"text": "Get a loan of Rs 7500 instantly qzaqv",
+"secret": ""
+},
+{
+"id": "qzaqw",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Debit alert",
+"text": "Rs 32000 debited from your account at Delhi qzaqw",
+"secret": ""
+},
+{
+"id": "qzaqx",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Pre-approved loan",
+"text": "Get a loan of Rs 7500 instantly qzaqx",
+"secret": ""
+}
+]

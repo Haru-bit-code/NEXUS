@@ -1,0 +1,4320 @@
+[
+{
+"truth": "important",
+"sender": "Dad",
+"address": "dad@family.example",
+"subject": "Tickets for the wedding",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 26
+},
+{
+"truth": "normal",
+"sender": "Imran",
+"address": "imran@friends.example",
+"subject": "Photos from Delhi",
+"labels": [
+"INBOX"
+],
+"ageDays": 84
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX"
+],
+"ageDays": 52
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Pune",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 22
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 60% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 19
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 2 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 69
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX"
+],
+"ageDays": 5
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 60
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 73
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 11
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 60% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 60
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX"
+],
+"ageDays": 69
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 8 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS"
+],
+"ageDays": 6
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 5 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 60
+},
+{
+"truth": "normal",
+"sender": "City Power",
+"address": "bill@power.example",
+"subject": "Your electricity statement",
+"labels": [
+"INBOX"
+],
+"ageDays": 30
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Kochi",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS"
+],
+"ageDays": 33
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 302205",
+"labels": [
+"INBOX"
+],
+"ageDays": 82
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 629034",
+"labels": [
+"INBOX"
+],
+"ageDays": 8
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 71
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 17
+},
+{
+"truth": "normal",
+"sender": "Ravi",
+"address": "ravi@friends.example",
+"subject": "Photos from Chennai",
+"labels": [
+"INBOX"
+],
+"ageDays": 63
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 34
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 20% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 71
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 60% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 38
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 25
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 2 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 26
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 3 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 60
+},
+{
+"truth": "important",
+"sender": "Dad",
+"address": "dad@family.example",
+"subject": "Tickets for the wedding",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 23
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 80% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 9
+},
+{
+"truth": "important",
+"sender": "Account Security",
+"address": "security@mail.example",
+"subject": "Security alert on your account",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 72
+},
+{
+"truth": "normal",
+"sender": "City Power",
+"address": "bill@power.example",
+"subject": "Your electricity statement",
+"labels": [
+"INBOX"
+],
+"ageDays": 88
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 7
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 90% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 57
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 42
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 54
+},
+{
+"truth": "normal",
+"sender": "Karthik",
+"address": "karthik@friends.example",
+"subject": "Photos from Chennai",
+"labels": [
+"INBOX"
+],
+"ageDays": 4
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 90% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 54
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Review requested: budget draft",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 84
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 78
+},
+{
+"truth": "normal",
+"sender": "Sana",
+"address": "sana@friends.example",
+"subject": "Photos from Pune",
+"labels": [
+"INBOX"
+],
+"ageDays": 2
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Delhi",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 71
+},
+{
+"truth": "normal",
+"sender": "City Power",
+"address": "bill@power.example",
+"subject": "Your electricity statement",
+"labels": [
+"INBOX"
+],
+"ageDays": 33
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 2
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 6 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 57
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 73
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 30% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS"
+],
+"ageDays": 46
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 41
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 78
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 83
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 13
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX"
+],
+"ageDays": 62
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 38
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 77
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 29
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 70% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 46
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 71
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 90% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 6
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 20% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 3
+},
+{
+"truth": "normal",
+"sender": "Meera",
+"address": "meera@friends.example",
+"subject": "Photos from Chennai",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 41
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 77
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 81
+},
+{
+"truth": "important",
+"sender": "Dad",
+"address": "dad@family.example",
+"subject": "Tickets for the wedding",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 78
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 4 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 48
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Delhi",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 11
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 73
+},
+{
+"truth": "normal",
+"sender": "Meera",
+"address": "meera@friends.example",
+"subject": "Photos from Pune",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 24
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 796663",
+"labels": [
+"INBOX"
+],
+"ageDays": 45
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 838504",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 8
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 6 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 75
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Mumbai",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 50
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Mumbai",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 0
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 87
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 90% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 22
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 60
+},
+{
+"truth": "important",
+"sender": "Account Security",
+"address": "security@mail.example",
+"subject": "Security alert on your account",
+"labels": [
+"INBOX"
+],
+"ageDays": 60
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 5
+},
+{
+"truth": "important",
+"sender": "Account Security",
+"address": "security@mail.example",
+"subject": "Security alert on your account",
+"labels": [
+"INBOX"
+],
+"ageDays": 46
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 58
+},
+{
+"truth": "important",
+"sender": "Dad",
+"address": "dad@family.example",
+"subject": "Tickets for the wedding",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 76
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX"
+],
+"ageDays": 68
+},
+{
+"truth": "normal",
+"sender": "Joseph",
+"address": "joseph@friends.example",
+"subject": "Photos from Delhi",
+"labels": [
+"INBOX"
+],
+"ageDays": 19
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 15
+},
+{
+"truth": "normal",
+"sender": "Asha",
+"address": "asha@friends.example",
+"subject": "Photos from Pune",
+"labels": [
+"INBOX"
+],
+"ageDays": 10
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX"
+],
+"ageDays": 59
+},
+{
+"truth": "important",
+"sender": "Dad",
+"address": "dad@family.example",
+"subject": "Tickets for the wedding",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 71
+},
+{
+"truth": "important",
+"sender": "Dad",
+"address": "dad@family.example",
+"subject": "Tickets for the wedding",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 16
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Review requested: budget draft",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 24
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 6 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 9
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX"
+],
+"ageDays": 30
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 67
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 1
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 81
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 73
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 28
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 6 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 75
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 30% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 19
+},
+{
+"truth": "normal",
+"sender": "Imran",
+"address": "imran@friends.example",
+"subject": "Photos from Mumbai",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 39
+},
+{
+"truth": "normal",
+"sender": "City Power",
+"address": "bill@power.example",
+"subject": "Your electricity statement",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 81
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Mumbai",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 42
+},
+{
+"truth": "normal",
+"sender": "Divya",
+"address": "divya@friends.example",
+"subject": "Photos from Kochi",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 71
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 783591",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 1
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 546004",
+"labels": [
+"INBOX"
+],
+"ageDays": 67
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 70% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 28
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 19
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 11
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 13
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 49
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX"
+],
+"ageDays": 31
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 38
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 29
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 8 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 34
+},
+{
+"truth": "important",
+"sender": "Dad",
+"address": "dad@family.example",
+"subject": "Tickets for the wedding",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 82
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 4 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 14
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 6 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 7
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Delhi",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 16
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 12
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 81
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 46
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 40% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS"
+],
+"ageDays": 70
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 78
+},
+{
+"truth": "normal",
+"sender": "Divya",
+"address": "divya@friends.example",
+"subject": "Photos from Pune",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 58
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 27
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 119660",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 39
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 7 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 48
+},
+{
+"truth": "important",
+"sender": "Account Security",
+"address": "security@mail.example",
+"subject": "Security alert on your account",
+"labels": [
+"INBOX"
+],
+"ageDays": 27
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 87
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Kochi",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 7
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Review requested: budget draft",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 84
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 503744",
+"labels": [
+"INBOX"
+],
+"ageDays": 87
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Review requested: budget draft",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 63
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 986249",
+"labels": [
+"INBOX"
+],
+"ageDays": 29
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 28
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 67
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 87
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Review requested: budget draft",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 14
+},
+{
+"truth": "normal",
+"sender": "City Power",
+"address": "bill@power.example",
+"subject": "Your electricity statement",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 81
+},
+{
+"truth": "normal",
+"sender": "Divya",
+"address": "divya@friends.example",
+"subject": "Photos from Mumbai",
+"labels": [
+"INBOX"
+],
+"ageDays": 5
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 952055",
+"labels": [
+"INBOX"
+],
+"ageDays": 77
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 82
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 80% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 25
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 57
+},
+{
+"truth": "normal",
+"sender": "Ravi",
+"address": "ravi@friends.example",
+"subject": "Photos from Chennai",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 40
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 88
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 63
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX"
+],
+"ageDays": 25
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 13
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 45
+},
+{
+"truth": "normal",
+"sender": "Asha",
+"address": "asha@friends.example",
+"subject": "Photos from Mumbai",
+"labels": [
+"INBOX"
+],
+"ageDays": 45
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 9 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 66
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 9 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS"
+],
+"ageDays": 4
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 4 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 55
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 585102",
+"labels": [
+"INBOX"
+],
+"ageDays": 32
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 729368",
+"labels": [
+"INBOX"
+],
+"ageDays": 15
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 79
+},
+{
+"truth": "normal",
+"sender": "Karthik",
+"address": "karthik@friends.example",
+"subject": "Photos from Mumbai",
+"labels": [
+"INBOX"
+],
+"ageDays": 66
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Pune",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 11
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 85
+},
+{
+"truth": "normal",
+"sender": "Asha",
+"address": "asha@friends.example",
+"subject": "Photos from Pune",
+"labels": [
+"INBOX"
+],
+"ageDays": 62
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 607804",
+"labels": [
+"INBOX"
+],
+"ageDays": 5
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 522020",
+"labels": [
+"INBOX"
+],
+"ageDays": 33
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 22
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 90% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 80
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 505907",
+"labels": [
+"INBOX"
+],
+"ageDays": 62
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 61
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 70
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Kochi",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 43
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 60% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 39
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX"
+],
+"ageDays": 54
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 17
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Chennai",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 64
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 3
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 84
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 80% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 53
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Pune",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 43
+},
+{
+"truth": "important",
+"sender": "Dad",
+"address": "dad@family.example",
+"subject": "Tickets for the wedding",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 48
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 32
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 78
+},
+{
+"truth": "normal",
+"sender": "Karthik",
+"address": "karthik@friends.example",
+"subject": "Photos from Kochi",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 6
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 4 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 38
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 56
+},
+{
+"truth": "normal",
+"sender": "Karthik",
+"address": "karthik@friends.example",
+"subject": "Photos from Pune",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 27
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Review requested: budget draft",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 73
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 735137",
+"labels": [
+"INBOX"
+],
+"ageDays": 1
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Delhi",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS"
+],
+"ageDays": 64
+},
+{
+"truth": "normal",
+"sender": "City Power",
+"address": "bill@power.example",
+"subject": "Your electricity statement",
+"labels": [
+"INBOX"
+],
+"ageDays": 28
+},
+{
+"truth": "normal",
+"sender": "Asha",
+"address": "asha@friends.example",
+"subject": "Photos from Delhi",
+"labels": [
+"INBOX"
+],
+"ageDays": 4
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 46
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX"
+],
+"ageDays": 72
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 5 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 79
+},
+{
+"truth": "normal",
+"sender": "Karthik",
+"address": "karthik@friends.example",
+"subject": "Photos from Pune",
+"labels": [
+"INBOX"
+],
+"ageDays": 36
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 56
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 90% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 69
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 83
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 76
+},
+{
+"truth": "normal",
+"sender": "Meera",
+"address": "meera@friends.example",
+"subject": "Photos from Delhi",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 56
+},
+{
+"truth": "normal",
+"sender": "Ravi",
+"address": "ravi@friends.example",
+"subject": "Photos from Mumbai",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 48
+},
+{
+"truth": "normal",
+"sender": "Karthik",
+"address": "karthik@friends.example",
+"subject": "Photos from Delhi",
+"labels": [
+"INBOX"
+],
+"ageDays": 42
+},
+{
+"truth": "normal",
+"sender": "City Power",
+"address": "bill@power.example",
+"subject": "Your electricity statement",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 34
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 4
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 66
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 87
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX"
+],
+"ageDays": 13
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Review requested: budget draft",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 3
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Chennai",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 31
+},
+{
+"truth": "important",
+"sender": "Account Security",
+"address": "security@mail.example",
+"subject": "Security alert on your account",
+"labels": [
+"INBOX"
+],
+"ageDays": 5
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 39
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Delhi",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 84
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Delhi",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 53
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 4 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 11
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 8 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 20
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 60% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS"
+],
+"ageDays": 11
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 2 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 61
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 74
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 8
+},
+{
+"truth": "normal",
+"sender": "Karthik",
+"address": "karthik@friends.example",
+"subject": "Photos from Mumbai",
+"labels": [
+"INBOX"
+],
+"ageDays": 80
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 3 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 65
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 21
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 3
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 4 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 42
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 74
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX"
+],
+"ageDays": 32
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 86
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 398526",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 31
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Review requested: budget draft",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 57
+},
+{
+"truth": "normal",
+"sender": "City Power",
+"address": "bill@power.example",
+"subject": "Your electricity statement",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 25
+},
+{
+"truth": "important",
+"sender": "Account Security",
+"address": "security@mail.example",
+"subject": "Security alert on your account",
+"labels": [
+"INBOX"
+],
+"ageDays": 27
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 5 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS"
+],
+"ageDays": 51
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 78
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 50% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 44
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 4
+},
+{
+"truth": "important",
+"sender": "Account Security",
+"address": "security@mail.example",
+"subject": "Security alert on your account",
+"labels": [
+"INBOX"
+],
+"ageDays": 44
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 89
+},
+{
+"truth": "normal",
+"sender": "Ravi",
+"address": "ravi@friends.example",
+"subject": "Photos from Mumbai",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 77
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 9 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 57
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 70% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 30
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 81
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 3
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 72
+},
+{
+"truth": "important",
+"sender": "Account Security",
+"address": "security@mail.example",
+"subject": "Security alert on your account",
+"labels": [
+"INBOX"
+],
+"ageDays": 15
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX"
+],
+"ageDays": 6
+},
+{
+"truth": "normal",
+"sender": "Sana",
+"address": "sana@friends.example",
+"subject": "Photos from Mumbai",
+"labels": [
+"INBOX"
+],
+"ageDays": 60
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Mumbai",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 80
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 40
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 27
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX"
+],
+"ageDays": 11
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 82
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 90% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 40
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 65
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Delhi",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 44
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 28
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 4 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS"
+],
+"ageDays": 58
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX"
+],
+"ageDays": 7
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 40% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 37
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 73
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 2 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 45
+},
+{
+"truth": "important",
+"sender": "Account Security",
+"address": "security@mail.example",
+"subject": "Security alert on your account",
+"labels": [
+"INBOX"
+],
+"ageDays": 64
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Review requested: budget draft",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 2
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 47
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 676689",
+"labels": [
+"INBOX"
+],
+"ageDays": 17
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 34
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 698886",
+"labels": [
+"INBOX"
+],
+"ageDays": 36
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 60
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Review requested: budget draft",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 10
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 65
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 33
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 291013",
+"labels": [
+"INBOX"
+],
+"ageDays": 56
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Kochi",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 42
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 76
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 1
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 7
+},
+{
+"truth": "important",
+"sender": "Account Security",
+"address": "security@mail.example",
+"subject": "Security alert on your account",
+"labels": [
+"INBOX"
+],
+"ageDays": 20
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 13
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 90% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 62
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 60% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 21
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Pune",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 72
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 30% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 64
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 34
+},
+{
+"truth": "normal",
+"sender": "Joseph",
+"address": "joseph@friends.example",
+"subject": "Photos from Mumbai",
+"labels": [
+"INBOX"
+],
+"ageDays": 37
+},
+{
+"truth": "normal",
+"sender": "Imran",
+"address": "imran@friends.example",
+"subject": "Photos from Pune",
+"labels": [
+"INBOX"
+],
+"ageDays": 50
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 80% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 33
+},
+{
+"truth": "normal",
+"sender": "Karthik",
+"address": "karthik@friends.example",
+"subject": "Photos from Delhi",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 4
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 6 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 26
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 71
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 80% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 36
+},
+{
+"truth": "normal",
+"sender": "City Power",
+"address": "bill@power.example",
+"subject": "Your electricity statement",
+"labels": [
+"INBOX"
+],
+"ageDays": 6
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 60
+},
+{
+"truth": "normal",
+"sender": "Sana",
+"address": "sana@friends.example",
+"subject": "Photos from Chennai",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 28
+},
+{
+"truth": "normal",
+"sender": "Joseph",
+"address": "joseph@friends.example",
+"subject": "Photos from Kochi",
+"labels": [
+"INBOX"
+],
+"ageDays": 26
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 90% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 6
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Review requested: budget draft",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 9
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 7 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 79
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 30% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 81
+},
+{
+"truth": "normal",
+"sender": "Imran",
+"address": "imran@friends.example",
+"subject": "Photos from Mumbai",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 12
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 20% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 33
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 3 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 62
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 29
+},
+{
+"truth": "normal",
+"sender": "Sana",
+"address": "sana@friends.example",
+"subject": "Photos from Chennai",
+"labels": [
+"INBOX"
+],
+"ageDays": 70
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX"
+],
+"ageDays": 77
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 83
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 46
+},
+{
+"truth": "normal",
+"sender": "Library",
+"address": "desk@library.example",
+"subject": "Your book is due soon",
+"labels": [
+"INBOX"
+],
+"ageDays": 5
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 55
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 40% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 83
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 20% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 52
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 48
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 60% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 72
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 56
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Delhi",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 20
+},
+{
+"truth": "important",
+"sender": "Dad",
+"address": "dad@family.example",
+"subject": "Tickets for the wedding",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 77
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 5 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 53
+},
+{
+"truth": "important",
+"sender": "Dad",
+"address": "dad@family.example",
+"subject": "Tickets for the wedding",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 10
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 40% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 54
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 32
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 86
+},
+{
+"truth": "normal",
+"sender": "Meera",
+"address": "meera@friends.example",
+"subject": "Photos from Pune",
+"labels": [
+"INBOX"
+],
+"ageDays": 36
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 9 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 9
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 28
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 25
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 50% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 64
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 237216",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 75
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 521890",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 34
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX"
+],
+"ageDays": 56
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 40% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 79
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 5 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 71
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 5 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 13
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 16
+},
+{
+"truth": "normal",
+"sender": "Karthik",
+"address": "karthik@friends.example",
+"subject": "Photos from Chennai",
+"labels": [
+"INBOX"
+],
+"ageDays": 64
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 5 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS"
+],
+"ageDays": 4
+},
+{
+"truth": "normal",
+"sender": "City Power",
+"address": "bill@power.example",
+"subject": "Your electricity statement",
+"labels": [
+"INBOX"
+],
+"ageDays": 18
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 30% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS"
+],
+"ageDays": 29
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 7 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 76
+},
+{
+"truth": "important",
+"sender": "Dad",
+"address": "dad@family.example",
+"subject": "Tickets for the wedding",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 69
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Pune",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 9
+},
+{
+"truth": "normal",
+"sender": "City Power",
+"address": "bill@power.example",
+"subject": "Your electricity statement",
+"labels": [
+"INBOX"
+],
+"ageDays": 14
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 46
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 56
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 21
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 66
+},
+{
+"truth": "important",
+"sender": "Dad",
+"address": "dad@family.example",
+"subject": "Tickets for the wedding",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 63
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Review requested: budget draft",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 42
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 2 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 48
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 7 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 41
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 38
+},
+{
+"truth": "important",
+"sender": "Account Security",
+"address": "security@mail.example",
+"subject": "Security alert on your account",
+"labels": [
+"INBOX"
+],
+"ageDays": 10
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 10
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Mumbai",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 18
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 71
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 5
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 5 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 39
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 454968",
+"labels": [
+"INBOX"
+],
+"ageDays": 30
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 50% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 79
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 70% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 36
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Pune",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 20
+},
+{
+"truth": "normal",
+"sender": "Sana",
+"address": "sana@friends.example",
+"subject": "Photos from Kochi",
+"labels": [
+"INBOX"
+],
+"ageDays": 71
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 14
+},
+{
+"truth": "normal",
+"sender": "City Power",
+"address": "bill@power.example",
+"subject": "Your electricity statement",
+"labels": [
+"INBOX"
+],
+"ageDays": 14
+},
+{
+"truth": "normal",
+"sender": "City Power",
+"address": "bill@power.example",
+"subject": "Your electricity statement",
+"labels": [
+"INBOX"
+],
+"ageDays": 87
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 11
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Review requested: budget draft",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 33
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 70% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 43
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 82
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 70% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 23
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 483998",
+"labels": [
+"INBOX"
+],
+"ageDays": 61
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 45
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 59
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 15
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 52
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 67
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 69
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 125359",
+"labels": [
+"INBOX"
+],
+"ageDays": 35
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Review requested: budget draft",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 10
+},
+{
+"truth": "normal",
+"sender": "City Power",
+"address": "bill@power.example",
+"subject": "Your electricity statement",
+"labels": [
+"INBOX"
+],
+"ageDays": 29
+},
+{
+"truth": "normal",
+"sender": "Joseph",
+"address": "joseph@friends.example",
+"subject": "Photos from Delhi",
+"labels": [
+"INBOX"
+],
+"ageDays": 78
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 769331",
+"labels": [
+"INBOX"
+],
+"ageDays": 71
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 28
+},
+{
+"truth": "normal",
+"sender": "City Power",
+"address": "bill@power.example",
+"subject": "Your electricity statement",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 83
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 83
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 3 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 42
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Pune",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 58
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 42
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 87
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 1
+},
+{
+"truth": "important",
+"sender": "City Bank",
+"address": "alerts@bank.example",
+"subject": "Invoice and payment due reminder",
+"labels": [
+"INBOX"
+],
+"ageDays": 79
+},
+{
+"truth": "spam",
+"sender": "Travel Deals",
+"address": "go@travel.example",
+"subject": "Invoice-free holidays to Delhi",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 5
+},
+{
+"truth": "important",
+"sender": "Account Security",
+"address": "security@mail.example",
+"subject": "Security alert on your account",
+"labels": [
+"INBOX"
+],
+"ageDays": 18
+},
+{
+"truth": "normal",
+"sender": "Joseph",
+"address": "joseph@friends.example",
+"subject": "Photos from Delhi",
+"labels": [
+"INBOX"
+],
+"ageDays": 40
+},
+{
+"truth": "normal",
+"sender": "Imran",
+"address": "imran@friends.example",
+"subject": "Photos from Delhi",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 89
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 10
+},
+{
+"truth": "code",
+"sender": "Login Service",
+"address": "no-reply@login.example",
+"subject": "Your verification code is 544593",
+"labels": [
+"INBOX"
+],
+"ageDays": 59
+},
+{
+"truth": "important",
+"sender": "Priya Menon",
+"address": "priya@work.example",
+"subject": "Deadline today for the quarterly report",
+"labels": [
+"INBOX"
+],
+"ageDays": 16
+},
+{
+"truth": "important",
+"sender": "Dad",
+"address": "dad@family.example",
+"subject": "Tickets for the wedding",
+"labels": [
+"INBOX",
+"STARRED"
+],
+"ageDays": 86
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 50% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 47
+},
+{
+"truth": "normal",
+"sender": "Asha",
+"address": "asha@friends.example",
+"subject": "Photos from Chennai",
+"labels": [
+"INBOX"
+],
+"ageDays": 21
+},
+{
+"truth": "spam",
+"sender": "Course Hub",
+"address": "news@coursehub.example",
+"subject": "Crack any interview in 5 days",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS",
+"UNREAD"
+],
+"ageDays": 32
+},
+{
+"truth": "important",
+"sender": "Talent Team",
+"address": "talent@hire.example",
+"subject": "Interview invitation for next week",
+"labels": [
+"INBOX"
+],
+"ageDays": 37
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX"
+],
+"ageDays": 45
+},
+{
+"truth": "normal",
+"sender": "Meera",
+"address": "meera@friends.example",
+"subject": "Photos from Chennai",
+"labels": [
+"INBOX"
+],
+"ageDays": 26
+},
+{
+"truth": "spam",
+"sender": "Prize Desk",
+"address": "win@prize.example",
+"subject": "You won a transaction bonus",
+"labels": [
+"INBOX",
+"UNREAD"
+],
+"ageDays": 76
+},
+{
+"truth": "spam",
+"sender": "Mega Mart",
+"address": "deals@megamart.example",
+"subject": "Flat 30% off this weekend",
+"labels": [
+"INBOX",
+"CATEGORY_PROMOTIONS"
+],
+"ageDays": 68
+},
+{
+"truth": "normal",
+"sender": "Team Calendar",
+"address": "calendar@work.example",
+"subject": "Standup notes and project handoff",
+"labels": [
+"INBOX"
+],
+"ageDays": 76
+}
+]

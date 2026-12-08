@@ -27,12 +27,13 @@ class Runtime:
         fixtures = json.loads((ASSETS / "demo.json").read_text())
         rules = json.loads((ASSETS / "rules.json").read_text())
         model = json.loads((ASSETS / "classifier-v1.json").read_text())
+        signals = json.loads((ASSETS / "signals.json").read_text())
         self.analytics = Analytics(
             SqlReceipts(analytics), {row["id"] for row in fixtures}
         )
         self.pairing = Pairing(self.mailboxes)
         self.router = Router(
-            self.inbox, self.analytics, Classifier(rules, model), fixtures
+            self.inbox, self.analytics, Classifier(rules, model, signals), fixtures
         )
 
     def initialize(self):

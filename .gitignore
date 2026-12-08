@@ -13,3 +13,6 @@ local.properties
 .local/
 __pycache__/
 *.pyc
+.DS_Store
+*.p12
+backups/

@@ -1,8 +1,11 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <queries><intent><action android:name="android.provider.Telephony.SMS_DELIVER"/></intent></queries>
+    <queries>
+        <intent><action android:name="android.provider.Telephony.SMS_DELIVER"/></intent>
+        <intent><action android:name="android.intent.action.MAIN"/></intent>
+    </queries>
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
     <uses-permission android:name="android.permission.INTERNET"/>
-    <application android:networkSecurityConfig="@xml/network_security" android:label="NEXUS" android:allowBackup="false" android:dataExtractionRules="@xml/data_extraction" android:icon="@drawable/nexus" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+    <application android:networkSecurityConfig="@xml/network_security" android:label="NEXUS" android:allowBackup="false" android:dataExtractionRules="@xml/data_extraction" android:icon="@drawable/nexus" android:theme="@android:style/Theme.Material.NoActionBar">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
         </activity>

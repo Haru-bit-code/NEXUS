@@ -1,78 +1,14 @@
 import { NextRequest, NextResponse } from "next/server";
-import {
-  createRemoteJWKSet,
-  jwtVerify,
-  EncryptJWT,
-  jwtDecrypt,
-  type JWTPayload,
-} from "jose";
+import { createRemoteJWKSet, jwtVerify } from "jose";
 import { randomBytes, createHash } from "node:crypto";
+import { allowed, config, identity, read, save, signInRequired } from "../../../../lib/auth";
+import { recentMail } from "../../../../lib/gmail";
 const jwks = createRemoteJWKSet(
   new URL("https://www.googleapis.com/oauth2/v3/certs"),
 );
 const readScope = "https://www.googleapis.com/auth/gmail.readonly";
+const identityLife = 8 * 3600;
 type Context = { params: Promise<{ action: string }> };
-function config() {
-  const {
-    GOOGLE_CLIENT_ID: id,
-    GOOGLE_CLIENT_SECRET: secret,
-    NEXUS_SESSION_KEY: key,
-    NEXUS_ORIGIN: origin,
-  } = process.env;
-  if (!id || !secret || !key || !origin || !/^[0-9a-f]{64}$/i.test(key))
-    return null;
-  const url = new URL(origin);
-  if (
-    url.protocol !== "https:" &&
-    !(
-      url.protocol === "http:" &&
-      ["localhost", "127.0.0.1"].includes(url.hostname)
-    )
-  )
-    return null;
-  return {
-    id,
-    secret,
-    key: Buffer.from(key, "hex"),
-    origin: url.origin,
-    redirect: url.origin + "/api/google/callback",
-  };
-}
-type Config = NonNullable<ReturnType<typeof config>>;
-async function read(req: NextRequest, name: string, c: Config) {
-  try {
-    return (
-      await jwtDecrypt(req.cookies.get(name)?.value ?? "", c.key, {
-        audience: name,
-      })
-    ).payload;
-  } catch {
-    return null;
-  }
-}
-async function save(
-  res: NextResponse,
-  name: string,
-  payload: JWTPayload,
-  ttl: number,
-  c: Config,
-) {
-  const value = ttl
-    ? await new EncryptJWT(payload)
-        .setProtectedHeader({ alg: "dir", enc: "A256GCM" })
-        .setAudience(name)
-        .setIssuedAt()
-        .setExpirationTime(Math.floor(Date.now() / 1000) + ttl)
-        .encrypt(c.key)
-    : "";
-  res.cookies.set(name, value, {
-    httpOnly: true,
-    secure: c.origin.startsWith("https:"),
-    sameSite: "lax",
-    path: "/api/google",
-    maxAge: ttl,
-  });
-}
 async function handle(req: NextRequest, ctx: Context) {
   const { action } = await ctx.params;
   const json = (value: unknown, status = 200) =>
@@ -83,20 +19,24 @@ async function handle(req: NextRequest, ctx: Context) {
   const c = config();
   if (!c)
     return action === "status"
-      ? json({ configured: false })
+      ? json({ configured: false, required: signInRequired() })
       : json({ error: "Google is not configured" }, 503);
-  const session = await read(req, "identity", c);
+  const session = await identity(req, c);
   const gmail = await read(req, "gmail", c);
   if (action === "status" && req.method === "GET")
     return json({
       configured: true,
+      required: signInRequired(),
       email: session?.email,
       mail: !!session && gmail?.sub === session.sub,
     });
   if (req.method === "POST" && req.headers.get("origin") !== c.origin)
     return json({ error: "Origin mismatch" }, 403);
-  const home = (view: string) =>
-    NextResponse.redirect(c.origin + "/#" + view, 303);
+  const home = (view: string, problem?: string) =>
+    NextResponse.redirect(
+      c.origin + "/" + (problem ? "?signin=" + problem : "") + "#" + view,
+      303,
+    );
   if (req.method === "POST" && ["logout", "disconnect"].includes(action)) {
     const res = home("Settings");
     await save(res, "gmail", {}, 0, c);
@@ -139,7 +79,7 @@ async function handle(req: NextRequest, ctx: Context) {
     const flow = await read(req, "flow", c);
     const code = req.nextUrl.searchParams.get("code");
     if (!flow || !code || flow.state !== req.nextUrl.searchParams.get("state"))
-      return json({ error: "Consent expired or declined" }, 400);
+      return home("Settings", "cancelled");
     const response = await fetch("https://oauth2.googleapis.com/token", {
       method: "POST",
       body: new URLSearchParams({
@@ -153,7 +93,7 @@ async function handle(req: NextRequest, ctx: Context) {
       cache: "no-store",
       signal: AbortSignal.timeout(8000),
     });
-    if (!response.ok) return json({ error: "Authorization failed" }, 401);
+    if (!response.ok) return home("Settings", "failed");
     const tokens = await response.json();
     const { payload } = await jwtVerify(tokens.id_token, jwks, {
       issuer: ["accounts.google.com", "https://accounts.google.com"],
@@ -164,7 +104,13 @@ async function handle(req: NextRequest, ctx: Context) {
       payload.email_verified !== true ||
       !payload.sub
     )
-      return json({ error: "Identity mismatch" }, 401);
+      return home("Settings", "failed");
+    if (!allowed(payload.email)) {
+      const denied = home("Settings", "denied");
+      await save(denied, "flow", {}, 0, c);
+      await save(denied, "identity", {}, 0, c);
+      return denied;
+    }
     const res = home(flow.action === "connect" ? "Mail" : "Settings");
     await save(res, "flow", {}, 0, c);
     if (flow.action === "connect") {
@@ -174,10 +120,7 @@ async function handle(req: NextRequest, ctx: Context) {
         session.sub !== payload.sub ||
         !String(tokens.scope).split(" ").includes(readScope)
       )
-        return json(
-          { error: "Grant read access using the signed-in account" },
-          403,
-        );
+        return home("Settings", "gmail");
       await save(
         res,
         "gmail",
@@ -191,11 +134,23 @@ async function handle(req: NextRequest, ctx: Context) {
         res,
         "identity",
         { sub: payload.sub, email: payload.email },
-        3600,
+        identityLife,
         c,
       );
     }
     return res;
+  }
+  if (
+    action === "messages" &&
+    req.method === "GET" &&
+    session &&
+    gmail &&
+    gmail.sub === session.sub
+  ) {
+    const result = await recentMail(String(gmail.token));
+    return result.ok
+      ? json({ messages: result.messages })
+      : json({ error: "Reconnect Gmail in Settings" }, result.status);
   }
   if (
     action === "inbox" &&

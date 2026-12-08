@@ -1,0 +1,542 @@
+[
+{
+"id": "qzaqy",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Mega sale",
+"text": "Up to 50% off ends tonight qzaqy",
+"secret": ""
+},
+{
+"id": "qzaqz",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Order shipped",
+"text": "Your order has shipped from Pune qzaqz",
+"secret": ""
+},
+{
+"id": "qzara",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Delivery",
+"text": "Share OTP 926249 with the delivery agent qzara",
+"secret": "926249"
+},
+{
+"id": "qzarb",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Cart reminder",
+"text": "Items in your cart are waiting qzarb",
+"secret": ""
+},
+{
+"id": "qzarc",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Delivery",
+"text": "Share OTP 128179 with the delivery agent qzarc",
+"secret": "128179"
+},
+{
+"id": "qzard",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Mega sale",
+"text": "Up to 70% off ends tonight qzard",
+"secret": ""
+},
+{
+"id": "qzare",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Order shipped",
+"text": "Your order has shipped from Kochi qzare",
+"secret": ""
+},
+{
+"id": "qzarf",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Out for delivery",
+"text": "Your parcel arrives today, keep cash of Rs 1200 ready qzarf",
+"secret": ""
+},
+{
+"id": "qzarg",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Payment failed",
+"text": "Payment failed for your order, retry to keep it qzarg",
+"secret": ""
+},
+{
+"id": "qzarh",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Delivery",
+"text": "Share OTP 135985 with the delivery agent qzarh",
+"secret": "135985"
+},
+{
+"id": "qzari",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Out for delivery",
+"text": "Your parcel arrives today, keep cash of Rs 450 ready qzari",
+"secret": ""
+},
+{
+"id": "qzarj",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Out for delivery",
+"text": "Your parcel arrives today, keep cash of Rs 1200 ready qzarj",
+"secret": ""
+},
+{
+"id": "qzark",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Cart reminder",
+"text": "Items in your cart are waiting qzark",
+"secret": ""
+},
+{
+"id": "qzarl",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Order shipped",
+"text": "Your order has shipped from Kochi qzarl",
+"secret": ""
+},
+{
+"id": "qzarm",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Out for delivery",
+"text": "Your parcel arrives today, keep cash of Rs 7500 ready qzarm",
+"secret": ""
+},
+{
+"id": "qzarn",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Cart reminder",
+"text": "Items in your cart are waiting qzarn",
+"secret": ""
+},
+{
+"id": "qzaro",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Delivery",
+"text": "Share OTP 816839 with the delivery agent qzaro",
+"secret": "816839"
+},
+{
+"id": "qzarp",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Payment failed",
+"text": "Payment failed for your order, retry to keep it qzarp",
+"secret": ""
+},
+{
+"id": "qzarq",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Delivered",
+"text": "Your parcel was delivered qzarq",
+"secret": ""
+},
+{
+"id": "qzarr",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Delivery",
+"text": "Share OTP 245780 with the delivery agent qzarr",
+"secret": "245780"
+},
+{
+"id": "qzars",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Payment failed",
+"text": "Payment failed for your order, retry to keep it qzars",
+"secret": ""
+},
+{
+"id": "qzart",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Order shipped",
+"text": "Your order has shipped from Pune qzart",
+"secret": ""
+},
+{
+"id": "qzaru",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Delivered",
+"text": "Your parcel was delivered qzaru",
+"secret": ""
+},
+{
+"id": "qzarv",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Out for delivery",
+"text": "Your parcel arrives today, keep cash of Rs 450 ready qzarv",
+"secret": ""
+},
+{
+"id": "qzarw",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Order shipped",
+"text": "Your order has shipped from Mumbai qzarw",
+"secret": ""
+},
+{
+"id": "qzarx",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Delivery",
+"text": "Share OTP 840159 with the delivery agent qzarx",
+"secret": "840159"
+},
+{
+"id": "qzary",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Delivered",
+"text": "Your parcel was delivered qzary",
+"secret": ""
+},
+{
+"id": "qzarz",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Delivery",
+"text": "Share OTP 786142 with the delivery agent qzarz",
+"secret": "786142"
+},
+{
+"id": "qzasa",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Payment failed",
+"text": "Payment failed for your order, retry to keep it qzasa",
+"secret": ""
+},
+{
+"id": "qzasb",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Cashback",
+"text": "You will be paid you cashback on a payment of Rs 450 qzasb",
+"secret": ""
+},
+{
+"id": "qzasc",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Order shipped",
+"text": "Your order has shipped from Chennai qzasc",
+"secret": ""
+},
+{
+"id": "qzasd",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Delivery",
+"text": "Share OTP 204355 with the delivery agent qzasd",
+"secret": "204355"
+},
+{
+"id": "qzase",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Cart reminder",
+"text": "Items in your cart are waiting qzase",
+"secret": ""
+},
+{
+"id": "qzasf",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Cashback",
+"text": "You will be paid you cashback on a payment of Rs 7500 qzasf",
+"secret": ""
+},
+{
+"id": "qzasg",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Payment failed",
+"text": "Payment failed for your order, retry to keep it qzasg",
+"secret": ""
+},
+{
+"id": "qzash",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Cashback",
+"text": "You will be paid you cashback on a payment of Rs 450 qzash",
+"secret": ""
+},
+{
+"id": "qzasi",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Mega sale",
+"text": "Up to 60% off ends tonight qzasi",
+"secret": ""
+},
+{
+"id": "qzasj",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Cart reminder",
+"text": "Items in your cart are waiting qzasj",
+"secret": ""
+},
+{
+"id": "qzask",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Delivery",
+"text": "Share OTP 924284 with the delivery agent qzask",
+"secret": "924284"
+},
+{
+"id": "qzasl",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Cart reminder",
+"text": "Items in your cart are waiting qzasl",
+"secret": ""
+},
+{
+"id": "qzasm",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Mega sale",
+"text": "Up to 30% off ends tonight qzasm",
+"secret": ""
+},
+{
+"id": "qzasn",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Mega sale",
+"text": "Up to 30% off ends tonight qzasn",
+"secret": ""
+},
+{
+"id": "qzaso",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Delivery",
+"text": "Share OTP 267635 with the delivery agent qzaso",
+"secret": "267635"
+},
+{
+"id": "qzasp",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Out for delivery",
+"text": "Your parcel arrives today, keep cash of Rs 450 ready qzasp",
+"secret": ""
+},
+{
+"id": "qzasq",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Order shipped",
+"text": "Your order has shipped from Kochi qzasq",
+"secret": ""
+},
+{
+"id": "qzasr",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Out for delivery",
+"text": "Your parcel arrives today, keep cash of Rs 32000 ready qzasr",
+"secret": ""
+},
+{
+"id": "qzass",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Order shipped",
+"text": "Your order has shipped from Mumbai qzass",
+"secret": ""
+},
+{
+"id": "qzast",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Delivery",
+"text": "Share OTP 134738 with the delivery agent qzast",
+"secret": "134738"
+},
+{
+"id": "qzasu",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Mega sale",
+"text": "Up to 40% off ends tonight qzasu",
+"secret": ""
+},
+{
+"id": "qzasv",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Delivered",
+"text": "Your parcel was delivered qzasv",
+"secret": ""
+},
+{
+"id": "qzasw",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Delivered",
+"text": "Your parcel was delivered qzasw",
+"secret": ""
+},
+{
+"id": "qzasx",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Delivered",
+"text": "Your parcel was delivered qzasx",
+"secret": ""
+},
+{
+"id": "qzasy",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Order shipped",
+"text": "Your order has shipped from Delhi qzasy",
+"secret": ""
+},
+{
+"id": "qzasz",
+"truth": "code",
+"style": "plain",
+"sender": "",
+"title": "Delivery",
+"text": "Share OTP 527065 with the delivery agent qzasz",
+"secret": "527065"
+},
+{
+"id": "qzata",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Delivered",
+"text": "Your parcel was delivered qzata",
+"secret": ""
+},
+{
+"id": "qzatb",
+"truth": "important",
+"style": "plain",
+"sender": "",
+"title": "Payment failed",
+"text": "Payment failed for your order, retry to keep it qzatb",
+"secret": ""
+},
+{
+"id": "qzatc",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Mega sale",
+"text": "Up to 20% off ends tonight qzatc",
+"secret": ""
+},
+{
+"id": "qzatd",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Cart reminder",
+"text": "Items in your cart are waiting qzatd",
+"secret": ""
+},
+{
+"id": "qzate",
+"truth": "normal",
+"style": "plain",
+"sender": "",
+"title": "Order shipped",
+"text": "Your order has shipped from Mumbai qzate",
+"secret": ""
+},
+{
+"id": "qzatf",
+"truth": "spam",
+"style": "plain",
+"sender": "",
+"title": "Mega sale",
+"text": "Up to 50% off ends tonight qzatf",
+"secret": ""
+}
+]

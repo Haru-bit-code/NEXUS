@@ -1,0 +1,632 @@
+[
+{
+"id": "qzajq",
+"truth": "important",
+"style": "message",
+"sender": "Incident Bot",
+"title": "Incident Bot",
+"text": "Incident opened: checkout is failing for users qzajq",
+"secret": ""
+},
+{
+"id": "qzajr",
+"truth": "important",
+"style": "message",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Review requested on the release branch qzajr",
+"secret": ""
+},
+{
+"id": "qzajs",
+"truth": "normal",
+"style": "message",
+"sender": "Joseph",
+"title": "Joseph",
+"text": "Notes from standup are in the channel qzajs",
+"secret": ""
+},
+{
+"id": "qzajt",
+"truth": "normal",
+"style": "message",
+"sender": "random",
+"title": "random",
+"text": "Ravi: anyone up for lunch? qzajt",
+"secret": ""
+},
+{
+"id": "qzaju",
+"truth": "normal",
+"style": "message",
+"sender": "random",
+"title": "random",
+"text": "Asha: anyone up for lunch? qzaju",
+"secret": ""
+},
+{
+"id": "qzajv",
+"truth": "code",
+"style": "message",
+"sender": "Security",
+"title": "Security",
+"text": "Sign in code 581235 qzajv",
+"secret": "581235"
+},
+{
+"id": "qzajw",
+"truth": "important",
+"style": "message",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline moved to today, need your numbers qzajw",
+"secret": ""
+},
+{
+"id": "qzajx",
+"truth": "normal",
+"style": "message",
+"sender": "Imran",
+"title": "Imran",
+"text": "Project handoff doc updated qzajx",
+"secret": ""
+},
+{
+"id": "qzajy",
+"truth": "important",
+"style": "message",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline moved to today, need your numbers qzajy",
+"secret": ""
+},
+{
+"id": "qzajz",
+"truth": "normal",
+"style": "message",
+"sender": "Ravi",
+"title": "Ravi",
+"text": "Notes from standup are in the channel qzajz",
+"secret": ""
+},
+{
+"id": "qzaka",
+"truth": "normal",
+"style": "message",
+"sender": "Divya",
+"title": "Divya",
+"text": "Notes from standup are in the channel qzaka",
+"secret": ""
+},
+{
+"id": "qzakb",
+"truth": "important",
+"style": "message",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline moved to today, need your numbers qzakb",
+"secret": ""
+},
+{
+"id": "qzakc",
+"truth": "important",
+"style": "message",
+"sender": "Incident Bot",
+"title": "Incident Bot",
+"text": "Incident opened: checkout is failing for users qzakc",
+"secret": ""
+},
+{
+"id": "qzakd",
+"truth": "important",
+"style": "message",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Review requested on the release branch qzakd",
+"secret": ""
+},
+{
+"id": "qzake",
+"truth": "normal",
+"style": "message",
+"sender": "Meera",
+"title": "Meera",
+"text": "Notes from standup are in the channel qzake",
+"secret": ""
+},
+{
+"id": "qzakf",
+"truth": "important",
+"style": "message",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline moved to today, need your numbers qzakf",
+"secret": ""
+},
+{
+"id": "qzakg",
+"truth": "code",
+"style": "message",
+"sender": "Security",
+"title": "Security",
+"text": "Sign in code 943023 qzakg",
+"secret": "943023"
+},
+{
+"id": "qzakh",
+"truth": "normal",
+"style": "message",
+"sender": "random",
+"title": "random",
+"text": "Ravi: anyone up for lunch? qzakh",
+"secret": ""
+},
+{
+"id": "qzaki",
+"truth": "normal",
+"style": "message",
+"sender": "Ravi",
+"title": "Ravi",
+"text": "Notes from standup are in the channel qzaki",
+"secret": ""
+},
+{
+"id": "qzakj",
+"truth": "normal",
+"style": "message",
+"sender": "random",
+"title": "random",
+"text": "Meera: anyone up for lunch? qzakj",
+"secret": ""
+},
+{
+"id": "qzakk",
+"truth": "spam",
+"style": "message",
+"sender": "Poll Bot",
+"title": "Poll Bot",
+"text": "Vote for the office playlist qzakk",
+"secret": ""
+},
+{
+"id": "qzakl",
+"truth": "normal",
+"style": "message",
+"sender": "Imran",
+"title": "Imran",
+"text": "Notes from standup are in the channel qzakl",
+"secret": ""
+},
+{
+"id": "qzakm",
+"truth": "normal",
+"style": "message",
+"sender": "Ravi",
+"title": "Ravi",
+"text": "Notes from standup are in the channel qzakm",
+"secret": ""
+},
+{
+"id": "qzakn",
+"truth": "important",
+"style": "message",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline moved to today, need your numbers qzakn",
+"secret": ""
+},
+{
+"id": "qzako",
+"truth": "spam",
+"style": "message",
+"sender": "Poll Bot",
+"title": "Poll Bot",
+"text": "Vote for the office playlist qzako",
+"secret": ""
+},
+{
+"id": "qzakp",
+"truth": "normal",
+"style": "message",
+"sender": "Divya",
+"title": "Divya",
+"text": "Notes from standup are in the channel qzakp",
+"secret": ""
+},
+{
+"id": "qzakq",
+"truth": "spam",
+"style": "message",
+"sender": "Integrations",
+"title": "Integrations",
+"text": "Try our premium add-on free for 4 days qzakq",
+"secret": ""
+},
+{
+"id": "qzakr",
+"truth": "normal",
+"style": "message",
+"sender": "Karthik",
+"title": "Karthik",
+"text": "Notes from standup are in the channel qzakr",
+"secret": ""
+},
+{
+"id": "qzaks",
+"truth": "normal",
+"style": "message",
+"sender": "random",
+"title": "random",
+"text": "Joseph: anyone up for lunch? qzaks",
+"secret": ""
+},
+{
+"id": "qzakt",
+"truth": "normal",
+"style": "message",
+"sender": "Imran",
+"title": "Imran",
+"text": "Project handoff doc updated qzakt",
+"secret": ""
+},
+{
+"id": "qzaku",
+"truth": "normal",
+"style": "message",
+"sender": "Ravi",
+"title": "Ravi",
+"text": "Project handoff doc updated qzaku",
+"secret": ""
+},
+{
+"id": "qzakv",
+"truth": "normal",
+"style": "message",
+"sender": "Karthik",
+"title": "Karthik",
+"text": "Notes from standup are in the channel qzakv",
+"secret": ""
+},
+{
+"id": "qzakw",
+"truth": "important",
+"style": "message",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline moved to today, need your numbers qzakw",
+"secret": ""
+},
+{
+"id": "qzakx",
+"truth": "normal",
+"style": "message",
+"sender": "Karthik",
+"title": "Karthik",
+"text": "Notes from standup are in the channel qzakx",
+"secret": ""
+},
+{
+"id": "qzaky",
+"truth": "normal",
+"style": "message",
+"sender": "Meera",
+"title": "Meera",
+"text": "Project handoff doc updated qzaky",
+"secret": ""
+},
+{
+"id": "qzakz",
+"truth": "normal",
+"style": "message",
+"sender": "Imran",
+"title": "Imran",
+"text": "Project handoff doc updated qzakz",
+"secret": ""
+},
+{
+"id": "qzala",
+"truth": "important",
+"style": "message",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline moved to today, need your numbers qzala",
+"secret": ""
+},
+{
+"id": "qzalb",
+"truth": "normal",
+"style": "message",
+"sender": "Ravi",
+"title": "Ravi",
+"text": "Project handoff doc updated qzalb",
+"secret": ""
+},
+{
+"id": "qzalc",
+"truth": "normal",
+"style": "message",
+"sender": "random",
+"title": "random",
+"text": "Sana: anyone up for lunch? qzalc",
+"secret": ""
+},
+{
+"id": "qzald",
+"truth": "normal",
+"style": "message",
+"sender": "Meera",
+"title": "Meera",
+"text": "Notes from standup are in the channel qzald",
+"secret": ""
+},
+{
+"id": "qzale",
+"truth": "normal",
+"style": "message",
+"sender": "Joseph",
+"title": "Joseph",
+"text": "Notes from standup are in the channel qzale",
+"secret": ""
+},
+{
+"id": "qzalf",
+"truth": "important",
+"style": "message",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline moved to today, need your numbers qzalf",
+"secret": ""
+},
+{
+"id": "qzalg",
+"truth": "normal",
+"style": "message",
+"sender": "random",
+"title": "random",
+"text": "Joseph: anyone up for lunch? qzalg",
+"secret": ""
+},
+{
+"id": "qzalh",
+"truth": "important",
+"style": "message",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline moved to today, need your numbers qzalh",
+"secret": ""
+},
+{
+"id": "qzali",
+"truth": "normal",
+"style": "message",
+"sender": "Asha",
+"title": "Asha",
+"text": "Project handoff doc updated qzali",
+"secret": ""
+},
+{
+"id": "qzalj",
+"truth": "spam",
+"style": "message",
+"sender": "Poll Bot",
+"title": "Poll Bot",
+"text": "Vote for the office playlist qzalj",
+"secret": ""
+},
+{
+"id": "qzalk",
+"truth": "normal",
+"style": "message",
+"sender": "random",
+"title": "random",
+"text": "Joseph: anyone up for lunch? qzalk",
+"secret": ""
+},
+{
+"id": "qzall",
+"truth": "normal",
+"style": "message",
+"sender": "Karthik",
+"title": "Karthik",
+"text": "Project handoff doc updated qzall",
+"secret": ""
+},
+{
+"id": "qzalm",
+"truth": "important",
+"style": "message",
+"sender": "Incident Bot",
+"title": "Incident Bot",
+"text": "Incident opened: checkout is failing for users qzalm",
+"secret": ""
+},
+{
+"id": "qzaln",
+"truth": "normal",
+"style": "message",
+"sender": "random",
+"title": "random",
+"text": "Ravi: anyone up for lunch? qzaln",
+"secret": ""
+},
+{
+"id": "qzalo",
+"truth": "normal",
+"style": "message",
+"sender": "Karthik",
+"title": "Karthik",
+"text": "Notes from standup are in the channel qzalo",
+"secret": ""
+},
+{
+"id": "qzalp",
+"truth": "spam",
+"style": "message",
+"sender": "Integrations",
+"title": "Integrations",
+"text": "Try our premium add-on free for 2 days qzalp",
+"secret": ""
+},
+{
+"id": "qzalq",
+"truth": "normal",
+"style": "message",
+"sender": "random",
+"title": "random",
+"text": "Asha: anyone up for lunch? qzalq",
+"secret": ""
+},
+{
+"id": "qzalr",
+"truth": "normal",
+"style": "message",
+"sender": "Imran",
+"title": "Imran",
+"text": "Notes from standup are in the channel qzalr",
+"secret": ""
+},
+{
+"id": "qzals",
+"truth": "normal",
+"style": "message",
+"sender": "Asha",
+"title": "Asha",
+"text": "Notes from standup are in the channel qzals",
+"secret": ""
+},
+{
+"id": "qzalt",
+"truth": "normal",
+"style": "message",
+"sender": "random",
+"title": "random",
+"text": "Imran: anyone up for lunch? qzalt",
+"secret": ""
+},
+{
+"id": "qzalu",
+"truth": "spam",
+"style": "message",
+"sender": "Poll Bot",
+"title": "Poll Bot",
+"text": "Vote for the office playlist qzalu",
+"secret": ""
+},
+{
+"id": "qzalv",
+"truth": "spam",
+"style": "message",
+"sender": "Poll Bot",
+"title": "Poll Bot",
+"text": "Vote for the office playlist qzalv",
+"secret": ""
+},
+{
+"id": "qzalw",
+"truth": "spam",
+"style": "message",
+"sender": "Poll Bot",
+"title": "Poll Bot",
+"text": "Vote for the office playlist qzalw",
+"secret": ""
+},
+{
+"id": "qzalx",
+"truth": "normal",
+"style": "message",
+"sender": "random",
+"title": "random",
+"text": "Divya: anyone up for lunch? qzalx",
+"secret": ""
+},
+{
+"id": "qzaly",
+"truth": "normal",
+"style": "message",
+"sender": "random",
+"title": "random",
+"text": "Imran: anyone up for lunch? qzaly",
+"secret": ""
+},
+{
+"id": "qzalz",
+"truth": "spam",
+"style": "message",
+"sender": "Poll Bot",
+"title": "Poll Bot",
+"text": "Vote for the office playlist qzalz",
+"secret": ""
+},
+{
+"id": "qzama",
+"truth": "spam",
+"style": "message",
+"sender": "Poll Bot",
+"title": "Poll Bot",
+"text": "Vote for the office playlist qzama",
+"secret": ""
+},
+{
+"id": "qzamb",
+"truth": "normal",
+"style": "message",
+"sender": "Joseph",
+"title": "Joseph",
+"text": "Project handoff doc updated qzamb",
+"secret": ""
+},
+{
+"id": "qzamc",
+"truth": "spam",
+"style": "message",
+"sender": "Integrations",
+"title": "Integrations",
+"text": "Try our premium add-on free for 7 days qzamc",
+"secret": ""
+},
+{
+"id": "qzamd",
+"truth": "important",
+"style": "message",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Deadline moved to today, need your numbers qzamd",
+"secret": ""
+},
+{
+"id": "qzame",
+"truth": "normal",
+"style": "message",
+"sender": "Divya",
+"title": "Divya",
+"text": "Notes from standup are in the channel qzame",
+"secret": ""
+},
+{
+"id": "qzamf",
+"truth": "important",
+"style": "message",
+"sender": "Priya Menon",
+"title": "Priya Menon",
+"text": "Review requested on the release branch qzamf",
+"secret": ""
+},
+{
+"id": "qzamg",
+"truth": "spam",
+"style": "message",
+"sender": "Integrations",
+"title": "Integrations",
+"text": "Try our premium add-on free for 4 days qzamg",
+"secret": ""
+},
+{
+"id": "qzamh",
+"truth": "normal",
+"style": "message",
+"sender": "Imran",
+"title": "Imran",
+"text": "Notes from standup are in the channel qzamh",
+"secret": ""
+}
+]
